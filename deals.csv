@@ -1,0 +1,501 @@
+deal_id,vendor_id,customer_id,equipment_segment,equipment_description,deal_size,customer_credit_score_band,time_in_business_years,annual_revenue,industry_risk_score,collateral_strength_score,requested_term_months,recommended_structure,approval_probability_pct,recommended_rate_pct,expected_margin,risk_notes,human_review_required
+D-5001,V-1074,CU-7001,Municipal Equipment,snow plow truck,228427,660-679,11,967849,83,37,24,Working Capital,26.2,9.55,9934,"Stable revenue history, low volatility",True
+D-5002,V-1075,CU-7002,Manufacturing,industrial press,821148,680-719,36,57474296,75,31,24,Working Capital,24.5,9.57,34353,Seasonal revenue pattern noted,True
+D-5003,V-1080,CU-7003,Medical Equipment,surgical equipment,850907,680-719,7,1005002,28,91,24,$1 Buyout,44.7,6.83,32386,"Moderate leverage, adequate cash flow",True
+D-5004,V-1060,CU-7004,Transportation,refrigerated trailer,654018,760+,15,17222893,53,34,60,$1 Buyout,33.9,9.04,53671,"Stable revenue history, low volatility",True
+D-5005,V-1013,CU-7005,Transportation,delivery van fleet,2327526,760+,37,39338154,63,75,60,$1 Buyout,26.9,8.01,184080,"Stable revenue history, low volatility",True
+D-5006,V-1075,CU-7006,Manufacturing,industrial press,1521532,620-659,3,14705219,14,62,84,FMV Lease,29.4,7.42,119946,"Moderate leverage, adequate cash flow",True
+D-5007,V-1093,CU-7007,Material Handling,forklift,784215,760+,25,33911742,45,71,24,$1 Buyout,44.9,7.77,29679,"High collateral strength, low industry risk",True
+D-5008,V-1083,CU-7008,Manufacturing,CNC machine,1491328,680-719,33,5343509,68,66,36,Loan,28.0,8.38,54225,"Moderate leverage, adequate cash flow",True
+D-5009,V-1076,CU-7009,Transportation,refrigerated trailer,742945,660-679,34,41981957,30,75,84,$1 Buyout,43.8,7.35,27730,"Stable revenue history, low volatility",True
+D-5010,V-1044,CU-7010,Municipal Equipment,waste collection truck,992226,660-679,33,28612282,52,44,48,FMV Lease,29.2,8.72,50955,Seasonal revenue pattern noted,True
+D-5011,V-1001,CU-7011,Specialty Vehicles,custom trailer,954301,720-759,35,4148108,29,37,24,Working Capital,35.9,8.47,82535,"High collateral strength, low industry risk",True
+D-5012,V-1092,CU-7012,Material Handling,reach truck,473010,620-659,28,22969243,79,79,48,Working Capital,36.2,8.21,51100,"Stable revenue history, low volatility",True
+D-5013,V-1047,CU-7013,Municipal Equipment,waste collection truck,1611676,720-759,11,53227507,17,70,84,FMV Lease,37.3,7.24,127593,Seasonal revenue pattern noted,True
+D-5014,V-1050,CU-7014,Manufacturing,CNC machine,1549107,620-659,10,16412990,54,54,24,Loan,21.2,8.46,155878,"New entity, limited operating history",True
+D-5015,V-1008,CU-7015,Manufacturing,industrial press,1033107,680-719,9,43978132,43,21,60,Working Capital,23.0,9.23,98414,"Moderate leverage, adequate cash flow",True
+D-5016,V-1010,CU-7016,Specialty Vehicles,utility bucket truck,2268416,760+,15,36774233,55,40,36,FMV Lease,18.8,8.9,88723,"High collateral strength, low industry risk",True
+D-5017,V-1031,CU-7017,Material Handling,forklift,1905968,720-759,14,12554013,44,62,72,Working Capital,27.8,8.02,190569,Seasonal revenue pattern noted,True
+D-5018,V-1018,CU-7018,Transportation,delivery van fleet,2411984,760+,21,3134167,16,50,60,$1 Buyout,29.2,7.82,105151,Seasonal revenue pattern noted,True
+D-5019,V-1023,CU-7019,Material Handling,forklift,2399057,620-659,34,38564456,60,45,72,Loan,12.3,8.85,107802,Seasonal revenue pattern noted,True
+D-5020,V-1029,CU-7020,Medical Equipment,surgical equipment,649138,660-679,32,39489988,43,69,24,FMV Lease,40.7,7.79,54440,"Stable revenue history, low volatility",True
+D-5021,V-1100,CU-7021,Material Handling,forklift,418017,660-679,15,20075688,44,34,72,FMV Lease,32.5,8.86,30656,"Strong collateral, moderate cyclicality",False
+D-5022,V-1063,CU-7022,Construction,skid steer loader,2360708,720-759,19,54095987,17,23,36,Loan,20.4,8.65,214545,Seasonal revenue pattern noted,True
+D-5023,V-1057,CU-7023,Material Handling,forklift,1945614,620-659,17,18409256,22,97,24,$1 Buyout,36.5,6.53,157905,"Strong collateral, moderate cyclicality",True
+D-5024,V-1074,CU-7024,Municipal Equipment,street sweeper,1783617,620-659,9,349229,54,47,84,Working Capital,16.8,8.67,80068,"New entity, limited operating history",True
+D-5025,V-1034,CU-7025,Transportation,semi-tractor,189529,760+,41,18932534,83,95,24,FMV Lease,49.3,7.81,16525,"High collateral strength, low industry risk",True
+D-5026,V-1007,CU-7026,Municipal Equipment,waste collection truck,254034,720-759,9,4875328,55,96,60,$1 Buyout,49.2,7.22,27630,"New entity, limited operating history",False
+D-5027,V-1068,CU-7027,Warehouse Automation,robotic picker,114851,620-659,17,560508,48,93,84,FMV Lease,48.6,7.17,7961,"Stable revenue history, low volatility",False
+D-5028,V-1003,CU-7028,Warehouse Automation,automated guided vehicle,215154,620-659,32,51885245,20,42,36,FMV Lease,41.3,8.14,6916,"High collateral strength, low industry risk",False
+D-5029,V-1049,CU-7029,Warehouse Automation,automated guided vehicle,1624975,720-759,18,33434111,17,32,60,Working Capital,29.8,8.38,147743,Seasonal revenue pattern noted,True
+D-5030,V-1082,CU-7030,Medical Equipment,mobile diagnostic unit,1628740,760+,41,25177234,10,24,36,FMV Lease,31.7,8.48,61286,"New entity, limited operating history",True
+D-5031,V-1018,CU-7031,Transportation,semi-tractor,1979762,720-759,26,9042239,66,47,60,FMV Lease,20.8,8.91,103832,"Stable revenue history, low volatility",True
+D-5032,V-1084,CU-7032,Manufacturing,packaging line,2032497,660-679,34,41824456,20,83,84,FMV Lease,34.9,6.91,166354,"New entity, limited operating history",True
+D-5033,V-1049,CU-7033,Warehouse Automation,robotic picker,1106784,660-679,23,6265928,22,30,24,$1 Buyout,30.5,8.54,58426,"Stable revenue history, low volatility",True
+D-5034,V-1036,CU-7034,Specialty Vehicles,mobile command vehicle,815370,720-759,25,55173845,32,28,84,Working Capital,34.4,8.8,47000,"Stable revenue history, low volatility",True
+D-5035,V-1081,CU-7035,Warehouse Automation,automated guided vehicle,2200367,660-679,43,33314876,30,58,48,Loan,25.0,7.86,207538,"Strong collateral, moderate cyclicality",True
+D-5036,V-1011,CU-7036,Material Handling,reach truck,782239,660-679,2,5035218,62,25,60,FMV Lease,19.1,9.49,44662,"Strong collateral, moderate cyclicality",True
+D-5037,V-1023,CU-7037,Material Handling,reach truck,484115,760+,42,8668730,81,66,72,FMV Lease,39.5,8.64,42018,"High collateral strength, low industry risk",True
+D-5038,V-1071,CU-7038,Manufacturing,CNC machine,2052230,620-659,24,19632472,17,71,48,Loan,30.8,7.21,106820,"Strong collateral, moderate cyclicality",True
+D-5039,V-1017,CU-7039,Warehouse Automation,conveyor system,1602246,620-659,28,25436978,16,53,48,Working Capital,31.0,7.73,122286,"High collateral strength, low industry risk",True
+D-5040,V-1050,CU-7040,Manufacturing,industrial press,1225150,620-659,34,29969679,45,22,84,Working Capital,21.2,9.24,68037,"Stable revenue history, low volatility",True
+D-5041,V-1088,CU-7041,Transportation,delivery van fleet,1800943,760+,3,3994562,11,66,36,FMV Lease,35.2,7.24,188506,Seasonal revenue pattern noted,True
+D-5042,V-1054,CU-7042,Manufacturing,CNC machine,1547347,680-719,13,4119160,65,27,24,FMV Lease,16.2,9.49,84946,"Strong collateral, moderate cyclicality",True
+D-5043,V-1098,CU-7043,Medical Equipment,surgical equipment,1773587,680-719,36,36377146,73,51,24,Loan,20.4,8.93,84853,"Strong collateral, moderate cyclicality",True
+D-5044,V-1095,CU-7044,Warehouse Automation,robotic picker,698302,720-759,11,22191247,36,60,24,Loan,40.1,7.92,37280,Seasonal revenue pattern noted,True
+D-5045,V-1053,CU-7045,Warehouse Automation,robotic picker,860245,720-759,7,6479563,47,72,72,$1 Buyout,38.1,7.78,66385,"Moderate leverage, adequate cash flow",True
+D-5046,V-1033,CU-7046,Construction,concrete mixer truck,96676,660-679,6,2611739,34,58,36,$1 Buyout,41.0,7.94,7236,"New entity, limited operating history",False
+D-5047,V-1057,CU-7047,Material Handling,reach truck,1672400,720-759,14,20969002,53,66,24,$1 Buyout,29.4,8.08,94365,"Moderate leverage, adequate cash flow",True
+D-5048,V-1033,CU-7048,Construction,excavator,350601,720-759,20,53594552,12,86,24,$1 Buyout,57.6,6.66,22419,"High collateral strength, low industry risk",False
+D-5049,V-1002,CU-7049,Material Handling,reach truck,2289761,680-719,42,17418610,74,91,48,$1 Buyout,25.1,7.75,105819,"Moderate leverage, adequate cash flow",True
+D-5050,V-1097,CU-7050,Transportation,delivery van fleet,2362156,680-719,20,16330264,20,74,36,FMV Lease,30.9,7.18,210788,Seasonal revenue pattern noted,True
+D-5051,V-1093,CU-7051,Material Handling,forklift,200832,720-759,31,38983413,15,85,24,$1 Buyout,58.2,6.75,20600,Seasonal revenue pattern noted,False
+D-5052,V-1082,CU-7052,Medical Equipment,MRI machine,1297008,760+,12,30506737,17,71,84,$1 Buyout,43.0,7.21,44552,"New entity, limited operating history",True
+D-5053,V-1030,CU-7053,Material Handling,forklift,591719,680-719,35,3720986,73,87,60,FMV Lease,41.2,7.85,48947,"New entity, limited operating history",True
+D-5054,V-1035,CU-7054,Material Handling,reach truck,1328726,620-659,4,52744787,79,84,72,$1 Buyout,24.1,8.06,144523,"New entity, limited operating history",True
+D-5055,V-1025,CU-7055,Transportation,semi-tractor,203731,620-659,15,19543624,10,66,60,$1 Buyout,48.0,7.22,9173,"Strong collateral, moderate cyclicality",False
+D-5056,V-1005,CU-7056,Transportation,delivery van fleet,920438,620-659,15,40840730,66,45,84,Working Capital,24.3,8.97,78559,"High collateral strength, low industry risk",True
+D-5057,V-1064,CU-7057,Manufacturing,CNC machine,102200,620-659,44,47002350,80,90,24,$1 Buyout,42.5,7.9,6754,"New entity, limited operating history",True
+D-5058,V-1079,CU-7058,Construction,excavator,31688,660-679,34,47643341,56,43,36,$1 Buyout,37.7,8.83,3401,"Moderate leverage, adequate cash flow",False
+D-5059,V-1044,CU-7059,Municipal Equipment,street sweeper,1126106,720-759,19,33294492,42,84,60,$1 Buyout,43.0,7.32,117755,"High collateral strength, low industry risk",True
+D-5060,V-1029,CU-7060,Medical Equipment,surgical equipment,1767521,680-719,37,33910039,62,78,36,$1 Buyout,29.4,7.9,82528,"High collateral strength, low industry risk",True
+D-5061,V-1050,CU-7061,Manufacturing,industrial press,1476847,760+,38,36718463,19,83,24,Working Capital,46.2,6.89,133896,"New entity, limited operating history",True
+D-5062,V-1042,CU-7062,Material Handling,reach truck,1043858,760+,26,338345,58,76,24,FMV Lease,41.0,7.88,98952,"High collateral strength, low industry risk",True
+D-5063,V-1069,CU-7063,Manufacturing,packaging line,706013,680-719,32,59279954,82,91,84,$1 Buyout,39.3,7.91,55601,"Stable revenue history, low volatility",True
+D-5064,V-1008,CU-7064,Manufacturing,packaging line,1916960,680-719,23,52133875,18,49,72,Loan,29.5,7.89,123808,"Strong collateral, moderate cyclicality",True
+D-5065,V-1094,CU-7065,Transportation,semi-tractor,2096478,620-659,22,3208728,11,56,24,FMV Lease,27.8,7.54,181156,"Moderate leverage, adequate cash flow",True
+D-5066,V-1061,CU-7066,Municipal Equipment,street sweeper,1486559,660-679,7,18423884,76,62,60,Working Capital,20.0,8.66,71384,"Stable revenue history, low volatility",True
+D-5067,V-1066,CU-7067,Manufacturing,industrial press,1207998,680-719,44,7132385,73,87,60,FMV Lease,35.1,7.85,86417,"Stable revenue history, low volatility",True
+D-5068,V-1030,CU-7068,Material Handling,pallet jack fleet,2000782,760+,41,37474673,48,75,48,$1 Buyout,33.1,7.71,204801,"Stable revenue history, low volatility",True
+D-5069,V-1030,CU-7069,Material Handling,forklift,2033293,760+,38,29129597,72,43,36,Working Capital,20.0,9.15,83844,"Stable revenue history, low volatility",True
+D-5070,V-1089,CU-7070,Transportation,semi-tractor,815964,680-719,18,49260253,29,78,24,$1 Buyout,44.9,7.24,76179,"High collateral strength, low industry risk",True
+D-5071,V-1041,CU-7071,Construction,excavator,1810357,660-679,36,23609656,46,80,84,FMV Lease,31.2,7.52,170735,"Stable revenue history, low volatility",True
+D-5072,V-1023,CU-7072,Material Handling,pallet jack fleet,230699,760+,2,59861224,75,88,36,FMV Lease,43.3,7.86,12214,"Stable revenue history, low volatility",True
+D-5073,V-1014,CU-7073,Transportation,semi-tractor,1260504,760+,42,538988,20,39,36,Loan,37.1,8.23,60582,"New entity, limited operating history",True
+D-5074,V-1066,CU-7074,Manufacturing,CNC machine,828867,680-719,40,36272638,62,48,60,$1 Buyout,31.3,8.8,46123,"Stable revenue history, low volatility",True
+D-5075,V-1097,CU-7075,Transportation,delivery van fleet,1560201,660-679,20,50180128,60,63,36,Working Capital,26.6,8.31,130737,Seasonal revenue pattern noted,True
+D-5076,V-1065,CU-7076,Medical Equipment,MRI machine,486573,660-679,43,36051844,41,65,24,$1 Buyout,41.7,7.87,46599,"Strong collateral, moderate cyclicality",False
+D-5077,V-1022,CU-7077,Manufacturing,CNC machine,2014296,680-719,13,2103533,71,33,60,$1 Buyout,11.8,9.43,182233,"Stable revenue history, low volatility",True
+D-5078,V-1036,CU-7078,Specialty Vehicles,utility bucket truck,982495,660-679,38,18050572,25,44,36,Loan,34.7,8.18,54442,Seasonal revenue pattern noted,True
+D-5079,V-1009,CU-7079,Specialty Vehicles,mobile command vehicle,408947,760+,39,3720257,25,90,48,$1 Buyout,57.4,6.8,34497,"Stable revenue history, low volatility",False
+D-5080,V-1026,CU-7080,Transportation,semi-tractor,539884,680-719,6,22985904,53,48,84,Loan,31.8,8.62,28991,"New entity, limited operating history",True
+D-5081,V-1093,CU-7081,Material Handling,pallet jack fleet,2197612,720-759,15,34419493,30,24,24,Loan,18.5,8.88,95992,"New entity, limited operating history",True
+D-5082,V-1073,CU-7082,Medical Equipment,MRI machine,473411,680-719,5,21076376,81,67,48,$1 Buyout,31.3,8.61,15675,"High collateral strength, low industry risk",True
+D-5083,V-1063,CU-7083,Construction,concrete mixer truck,1363222,620-659,34,25588045,32,23,48,FMV Lease,22.7,8.95,87794,Seasonal revenue pattern noted,True
+D-5084,V-1009,CU-7084,Specialty Vehicles,custom trailer,1441527,660-679,31,3931543,21,45,36,Loan,31.1,8.07,93876,"Moderate leverage, adequate cash flow",True
+D-5085,V-1072,CU-7085,Manufacturing,packaging line,1899555,760+,44,45335355,73,84,48,$1 Buyout,31.4,7.94,199025,"High collateral strength, low industry risk",True
+D-5086,V-1048,CU-7086,Specialty Vehicles,mobile command vehicle,1601143,680-719,38,26052168,71,82,60,$1 Buyout,30.3,7.96,79918,"Moderate leverage, adequate cash flow",True
+D-5087,V-1011,CU-7087,Material Handling,reach truck,2341652,720-759,40,34539493,53,33,72,Working Capital,16.2,9.07,118022,"Moderate leverage, adequate cash flow",True
+D-5088,V-1096,CU-7088,Warehouse Automation,automated guided vehicle,1111420,720-759,10,11580934,74,59,24,FMV Lease,27.8,8.71,97095,"Stable revenue history, low volatility",True
+D-5089,V-1087,CU-7089,Manufacturing,industrial press,784285,760+,9,5366049,48,55,24,Working Capital,37.0,8.31,52679,"New entity, limited operating history",True
+D-5090,V-1049,CU-7090,Warehouse Automation,robotic picker,706194,660-679,41,10155192,84,45,48,FMV Lease,25.9,9.33,35235,"Strong collateral, moderate cyclicality",True
+D-5091,V-1043,CU-7091,Transportation,delivery van fleet,1288693,720-759,15,39824361,57,93,48,$1 Buyout,39.5,7.35,122973,"New entity, limited operating history",True
+D-5092,V-1080,CU-7092,Medical Equipment,surgical equipment,1235889,680-719,4,45553858,82,26,72,$1 Buyout,12.9,9.86,129321,"New entity, limited operating history",True
+D-5093,V-1023,CU-7093,Material Handling,forklift,1319155,720-759,43,7934578,36,74,84,FMV Lease,40.1,7.5,73848,"Strong collateral, moderate cyclicality",True
+D-5094,V-1083,CU-7094,Manufacturing,CNC machine,1412388,620-659,29,39040036,68,52,24,$1 Buyout,22.3,8.8,44132,"Stable revenue history, low volatility",True
+D-5095,V-1008,CU-7095,Manufacturing,packaging line,457844,660-679,1,9699622,59,69,60,Working Capital,33.7,8.11,42970,"High collateral strength, low industry risk",True
+D-5096,V-1085,CU-7096,Specialty Vehicles,custom trailer,1416718,620-659,3,26023828,39,53,24,$1 Buyout,23.2,8.19,120231,Seasonal revenue pattern noted,True
+D-5097,V-1064,CU-7097,Manufacturing,packaging line,1574963,720-759,24,2155725,64,62,36,$1 Buyout,29.0,8.42,88556,Seasonal revenue pattern noted,True
+D-5098,V-1064,CU-7098,Manufacturing,packaging line,1197642,720-759,28,25000416,45,42,24,$1 Buyout,31.5,8.64,101616,"Strong collateral, moderate cyclicality",True
+D-5099,V-1077,CU-7099,Material Handling,pallet jack fleet,718204,720-759,31,38670701,58,67,24,Loan,40.0,8.15,63622,"High collateral strength, low industry risk",True
+D-5100,V-1071,CU-7100,Manufacturing,industrial press,602124,620-659,19,16878566,37,50,36,Loan,35.8,8.24,28655,"Moderate leverage, adequate cash flow",True
+D-5101,V-1015,CU-7101,Municipal Equipment,snow plow truck,1770016,680-719,4,28356934,12,72,24,$1 Buyout,33.1,7.08,98996,"Stable revenue history, low volatility",True
+D-5102,V-1057,CU-7102,Material Handling,forklift,654608,620-659,21,22426507,25,28,60,Working Capital,32.5,8.66,71956,"High collateral strength, low industry risk",True
+D-5103,V-1042,CU-7103,Material Handling,forklift,19795,620-659,1,25289591,63,91,84,$1 Buyout,41.3,7.53,1328,Seasonal revenue pattern noted,True
+D-5104,V-1023,CU-7104,Material Handling,pallet jack fleet,2467427,620-659,38,55757122,29,31,84,Loan,14.3,8.65,175850,"High collateral strength, low industry risk",True
+D-5105,V-1084,CU-7105,Manufacturing,packaging line,1555901,760+,14,24183973,20,35,48,FMV Lease,31.4,8.35,147535,"Moderate leverage, adequate cash flow",True
+D-5106,V-1024,CU-7106,Specialty Vehicles,utility bucket truck,945304,680-719,30,48830449,76,62,72,Working Capital,30.8,8.66,67026,"New entity, limited operating history",True
+D-5107,V-1082,CU-7107,Medical Equipment,mobile diagnostic unit,975139,760+,18,18503207,48,62,48,Loan,39.5,8.1,62838,"Stable revenue history, low volatility",True
+D-5108,V-1087,CU-7108,Manufacturing,CNC machine,874812,760+,41,12678993,52,61,72,Working Capital,40.1,8.21,35961,Seasonal revenue pattern noted,True
+D-5109,V-1066,CU-7109,Manufacturing,industrial press,1471481,680-719,23,2450686,47,40,48,$1 Buyout,25.9,8.74,120555,"New entity, limited operating history",True
+D-5110,V-1080,CU-7110,Medical Equipment,surgical equipment,196507,620-659,9,11695843,55,33,36,Working Capital,29.0,9.11,9192,"Strong collateral, moderate cyclicality",False
+D-5111,V-1087,CU-7111,Manufacturing,CNC machine,748889,760+,19,57553875,80,75,24,$1 Buyout,39.0,8.35,81723,"Strong collateral, moderate cyclicality",True
+D-5112,V-1095,CU-7112,Warehouse Automation,conveyor system,278416,620-659,14,8044767,62,41,48,Working Capital,30.3,9.01,10365,"New entity, limited operating history",False
+D-5113,V-1050,CU-7113,Manufacturing,industrial press,408047,620-659,7,57244838,20,60,48,Loan,40.0,7.6,14734,"Stable revenue history, low volatility",False
+D-5114,V-1091,CU-7114,Manufacturing,CNC machine,361402,620-659,22,39213386,16,54,24,Loan,43.7,7.7,17614,"New entity, limited operating history",False
+D-5115,V-1022,CU-7115,Manufacturing,industrial press,562025,620-659,21,59429398,84,96,60,FMV Lease,38.6,7.8,31409,"Strong collateral, moderate cyclicality",True
+D-5116,V-1024,CU-7116,Specialty Vehicles,mobile command vehicle,50104,720-759,20,20577849,23,75,24,FMV Lease,55.6,7.21,4917,"Stable revenue history, low volatility",False
+D-5117,V-1031,CU-7117,Material Handling,forklift,472585,680-719,22,9402250,22,67,36,$1 Buyout,47.6,7.43,20694,Seasonal revenue pattern noted,False
+D-5118,V-1056,CU-7118,Municipal Equipment,waste collection truck,1419393,620-659,25,15261349,43,26,36,Loan,20.7,9.08,67755,"Stable revenue history, low volatility",True
+D-5119,V-1042,CU-7119,Material Handling,reach truck,2257389,660-679,36,56829469,58,71,60,$1 Buyout,22.1,8.03,159981,"Stable revenue history, low volatility",True
+D-5120,V-1036,CU-7120,Specialty Vehicles,custom trailer,1606331,660-679,6,23745707,33,86,60,FMV Lease,33.1,7.08,153765,"New entity, limited operating history",True
+D-5121,V-1052,CU-7121,Manufacturing,CNC machine,351175,720-759,41,28989425,29,38,48,$1 Buyout,42.2,8.44,20837,"Moderate leverage, adequate cash flow",False
+D-5122,V-1045,CU-7122,Material Handling,forklift,1677558,760+,25,27081289,72,86,36,$1 Buyout,34.3,7.86,103353,"New entity, limited operating history",True
+D-5123,V-1081,CU-7123,Warehouse Automation,robotic picker,2417547,720-759,8,35292376,18,81,72,FMV Lease,30.9,6.93,206983,Seasonal revenue pattern noted,True
+D-5124,V-1089,CU-7124,Transportation,refrigerated trailer,991251,620-659,29,25353617,23,22,72,$1 Buyout,28.0,8.8,81219,"High collateral strength, low industry risk",True
+D-5125,V-1006,CU-7125,Specialty Vehicles,utility bucket truck,1134973,620-659,17,16669883,64,44,48,Loan,23.0,8.96,117875,"High collateral strength, low industry risk",True
+D-5126,V-1003,CU-7126,Warehouse Automation,automated guided vehicle,197016,720-759,8,6326786,67,85,48,FMV Lease,44.3,7.79,11004,"Stable revenue history, low volatility",True
+D-5127,V-1060,CU-7127,Transportation,semi-tractor,1560163,660-679,40,17913896,59,63,72,$1 Buyout,26.8,8.29,160062,"Moderate leverage, adequate cash flow",True
+D-5128,V-1010,CU-7128,Specialty Vehicles,mobile command vehicle,1784322,620-659,41,31259261,34,84,72,$1 Buyout,33.4,7.16,124947,"Moderate leverage, adequate cash flow",True
+D-5129,V-1032,CU-7129,Manufacturing,packaging line,1479923,660-679,39,19283674,46,94,60,$1 Buyout,38.0,7.1,90008,"New entity, limited operating history",True
+D-5130,V-1100,CU-7130,Material Handling,forklift,394125,620-659,22,47966401,78,77,60,$1 Buyout,36.7,8.25,25300,"High collateral strength, low industry risk",True
+D-5131,V-1015,CU-7131,Municipal Equipment,snow plow truck,65615,680-719,23,51401456,63,82,60,$1 Buyout,47.2,7.8,2144,"Strong collateral, moderate cyclicality",False
+D-5132,V-1039,CU-7132,Construction,excavator,1193923,680-719,2,41517364,42,52,36,Loan,27.3,8.28,87187,"New entity, limited operating history",True
+D-5133,V-1048,CU-7133,Specialty Vehicles,mobile command vehicle,1458465,680-719,1,54489445,15,55,36,FMV Lease,30.5,7.65,104867,"Stable revenue history, low volatility",True
+D-5134,V-1053,CU-7134,Warehouse Automation,robotic picker,999954,760+,29,15158119,11,51,48,Loan,44.6,7.69,66760,Seasonal revenue pattern noted,True
+D-5135,V-1021,CU-7135,Manufacturing,packaging line,2489239,720-759,13,47406480,51,67,60,Working Capital,21.6,8.01,204911,Seasonal revenue pattern noted,True
+D-5136,V-1019,CU-7136,Transportation,semi-tractor,331554,720-759,31,29213640,78,82,60,Loan,43.6,8.1,11793,Seasonal revenue pattern noted,True
+D-5137,V-1050,CU-7137,Manufacturing,packaging line,215717,680-719,25,50202335,30,60,72,Loan,46.8,7.8,21737,"Stable revenue history, low volatility",False
+D-5138,V-1090,CU-7138,Material Handling,pallet jack fleet,524550,620-659,36,6617127,56,78,84,FMV Lease,40.1,7.78,18322,"High collateral strength, low industry risk",True
+D-5139,V-1045,CU-7139,Material Handling,forklift,518176,720-759,16,27126430,18,64,72,FMV Lease,48.0,7.44,43692,"New entity, limited operating history",True
+D-5140,V-1008,CU-7140,Manufacturing,CNC machine,2440098,660-679,8,1141450,35,31,72,Working Capital,11.2,8.77,243570,"Moderate leverage, adequate cash flow",True
+D-5141,V-1061,CU-7141,Municipal Equipment,snow plow truck,453497,760+,12,58579191,12,77,60,$1 Buyout,53.9,6.93,16041,"Stable revenue history, low volatility",False
+D-5142,V-1049,CU-7142,Warehouse Automation,conveyor system,2172364,660-679,24,39421818,68,84,24,$1 Buyout,24.2,7.84,189952,"New entity, limited operating history",True
+D-5143,V-1027,CU-7143,Warehouse Automation,automated guided vehicle,2138406,660-679,9,48071936,35,31,24,FMV Lease,14.6,8.77,154949,"Strong collateral, moderate cyclicality",True
+D-5144,V-1085,CU-7144,Specialty Vehicles,mobile command vehicle,190567,760+,21,57384388,30,94,24,$1 Buyout,59.6,6.78,10033,"Moderate leverage, adequate cash flow",False
+D-5145,V-1093,CU-7145,Material Handling,pallet jack fleet,1286878,720-759,19,48985514,69,79,60,FMV Lease,34.8,8.01,121679,"Moderate leverage, adequate cash flow",True
+D-5146,V-1087,CU-7146,Manufacturing,CNC machine,540832,760+,18,51447180,31,74,24,FMV Lease,50.3,7.4,31600,"High collateral strength, low industry risk",True
+D-5147,V-1079,CU-7147,Construction,skid steer loader,2243068,620-659,7,54614674,26,97,84,FMV Lease,29.7,6.61,79005,"Stable revenue history, low volatility",True
+D-5148,V-1008,CU-7148,Manufacturing,packaging line,1480883,680-719,18,26856694,54,61,72,$1 Buyout,29.0,8.25,100319,"Stable revenue history, low volatility",True
+D-5149,V-1072,CU-7149,Manufacturing,packaging line,2493317,660-679,1,7799815,51,46,48,Working Capital,9.2,8.64,199953,"Strong collateral, moderate cyclicality",True
+D-5150,V-1053,CU-7150,Warehouse Automation,robotic picker,1998128,660-679,37,482747,56,92,36,$1 Buyout,30.3,7.36,196397,"New entity, limited operating history",True
+D-5151,V-1059,CU-7151,Specialty Vehicles,mobile command vehicle,1383816,760+,28,3817245,25,62,36,FMV Lease,40.7,7.64,123596,Seasonal revenue pattern noted,True
+D-5152,V-1024,CU-7152,Specialty Vehicles,utility bucket truck,267894,760+,42,4336914,45,85,72,FMV Lease,53.6,7.35,8571,"Moderate leverage, adequate cash flow",False
+D-5153,V-1052,CU-7153,Manufacturing,industrial press,2031817,760+,6,34242247,27,76,24,$1 Buyout,33.1,7.26,185469,Seasonal revenue pattern noted,True
+D-5154,V-1073,CU-7154,Medical Equipment,surgical equipment,2083313,680-719,9,4380369,59,24,48,Working Capital,10.1,9.46,177757,Seasonal revenue pattern noted,True
+D-5155,V-1052,CU-7155,Manufacturing,packaging line,1223103,660-679,33,14793905,50,71,84,$1 Buyout,34.0,7.87,48251,"New entity, limited operating history",True
+D-5156,V-1048,CU-7156,Specialty Vehicles,utility bucket truck,1478095,680-719,20,17255147,18,59,24,FMV Lease,36.4,7.59,114172,"Stable revenue history, low volatility",True
+D-5157,V-1017,CU-7157,Warehouse Automation,automated guided vehicle,1813133,720-759,40,1864698,49,44,36,Loan,25.1,8.66,122800,Seasonal revenue pattern noted,True
+D-5158,V-1052,CU-7158,Manufacturing,CNC machine,768572,760+,7,43292384,53,35,24,Working Capital,30.6,9.01,54963,"High collateral strength, low industry risk",True
+D-5159,V-1005,CU-7159,Transportation,delivery van fleet,1106157,660-679,8,45463997,21,80,72,Working Capital,39.6,7.02,34903,"High collateral strength, low industry risk",True
+D-5160,V-1028,CU-7160,Manufacturing,industrial press,1178819,760+,41,22723676,75,32,60,$1 Buyout,25.2,9.54,40295,"Moderate leverage, adequate cash flow",True
+D-5161,V-1075,CU-7161,Manufacturing,industrial press,389372,720-759,35,32222588,11,20,36,Loan,40.9,8.62,21180,"High collateral strength, low industry risk",False
+D-5162,V-1019,CU-7162,Transportation,delivery van fleet,1539780,660-679,27,22942177,24,30,36,Loan,25.8,8.58,49868,"Stable revenue history, low volatility",True
+D-5163,V-1081,CU-7163,Warehouse Automation,automated guided vehicle,2080934,760+,17,34677267,52,84,48,FMV Lease,32.9,7.52,112667,"New entity, limited operating history",True
+D-5164,V-1005,CU-7164,Transportation,delivery van fleet,796999,620-659,41,6845230,44,49,84,Loan,32.5,8.41,59278,"Strong collateral, moderate cyclicality",True
+D-5165,V-1014,CU-7165,Transportation,semi-tractor,2434555,760+,29,39728998,49,46,72,FMV Lease,21.4,8.6,186791,"Strong collateral, moderate cyclicality",True
+D-5166,V-1071,CU-7166,Manufacturing,CNC machine,1060965,760+,19,19832100,82,33,84,Loan,24.9,9.65,87722,Seasonal revenue pattern noted,True
+D-5167,V-1100,CU-7167,Material Handling,reach truck,600155,620-659,13,38979625,13,58,84,FMV Lease,40.8,7.52,43754,Seasonal revenue pattern noted,True
+D-5168,V-1024,CU-7168,Specialty Vehicles,custom trailer,2073814,680-719,21,38264380,69,38,84,$1 Buyout,15.0,9.24,108701,"Stable revenue history, low volatility",True
+D-5169,V-1078,CU-7169,Manufacturing,CNC machine,293566,720-759,24,31637849,73,97,36,FMV Lease,48.7,7.55,15180,"New entity, limited operating history",True
+D-5170,V-1100,CU-7170,Material Handling,forklift,1242365,680-719,38,46302390,11,55,72,Loan,39.1,7.57,83029,"Strong collateral, moderate cyclicality",True
+D-5171,V-1046,CU-7171,Construction,concrete mixer truck,1037964,660-679,9,45451534,34,65,72,Loan,34.3,7.73,103997,"Strong collateral, moderate cyclicality",True
+D-5172,V-1060,CU-7172,Transportation,delivery van fleet,761294,620-659,19,18122972,67,39,72,FMV Lease,25.4,9.17,48040,"Moderate leverage, adequate cash flow",True
+D-5173,V-1093,CU-7173,Material Handling,reach truck,1837361,760+,25,43534244,61,38,84,Loan,22.9,9.08,168391,"Stable revenue history, low volatility",True
+D-5174,V-1062,CU-7174,Material Handling,forklift,1211478,720-759,23,5676285,59,87,72,FMV Lease,39.8,7.57,41061,"Stable revenue history, low volatility",True
+D-5175,V-1003,CU-7175,Warehouse Automation,robotic picker,2474301,720-759,16,16710161,83,39,48,FMV Lease,9.2,9.49,130397,"Stable revenue history, low volatility",True
+D-5176,V-1008,CU-7176,Manufacturing,industrial press,1712942,660-679,30,15247482,65,80,24,$1 Buyout,28.4,7.9,54743,"Moderate leverage, adequate cash flow",True
+D-5177,V-1065,CU-7177,Medical Equipment,surgical equipment,617924,760+,13,48867535,22,71,84,FMV Lease,49.1,7.31,45912,Seasonal revenue pattern noted,True
+D-5178,V-1058,CU-7178,Municipal Equipment,waste collection truck,769055,620-659,8,22042424,73,34,84,$1 Buyout,19.6,9.44,27936,Seasonal revenue pattern noted,True
+D-5179,V-1049,CU-7179,Warehouse Automation,conveyor system,202196,720-759,35,51036555,83,72,72,$1 Buyout,41.4,8.5,14246,Seasonal revenue pattern noted,True
+D-5180,V-1008,CU-7180,Manufacturing,packaging line,2210625,720-759,11,29955245,64,35,48,FMV Lease,13.1,9.23,239285,"New entity, limited operating history",True
+D-5181,V-1022,CU-7181,Manufacturing,industrial press,838687,620-659,18,37498189,79,96,48,$1 Buyout,36.2,7.7,46753,Seasonal revenue pattern noted,True
+D-5182,V-1086,CU-7182,Medical Equipment,mobile diagnostic unit,556228,720-759,43,51889079,32,72,24,FMV Lease,48.0,7.48,31065,"Stable revenue history, low volatility",True
+D-5183,V-1059,CU-7183,Specialty Vehicles,mobile command vehicle,1380055,620-659,20,30877529,26,93,72,$1 Buyout,41.2,6.73,53465,"High collateral strength, low industry risk",True
+D-5184,V-1063,CU-7184,Construction,excavator,2125912,760+,9,16121771,30,54,36,Loan,26.9,7.98,109913,"Moderate leverage, adequate cash flow",True
+D-5185,V-1065,CU-7185,Medical Equipment,MRI machine,146785,760+,31,10798230,26,35,48,FMV Lease,46.1,8.47,9966,"New entity, limited operating history",False
+D-5186,V-1004,CU-7186,Transportation,delivery van fleet,693255,680-719,41,13140025,33,56,84,FMV Lease,40.5,7.98,65312,"New entity, limited operating history",True
+D-5187,V-1013,CU-7187,Transportation,semi-tractor,324255,720-759,39,52960474,18,64,48,$1 Buyout,51.2,7.44,27526,"Moderate leverage, adequate cash flow",False
+D-5188,V-1092,CU-7188,Material Handling,pallet jack fleet,1145101,620-659,26,24688445,70,46,24,Working Capital,23.0,9.02,59426,"Strong collateral, moderate cyclicality",True
+D-5189,V-1045,CU-7189,Material Handling,pallet jack fleet,101765,660-679,13,39709022,20,28,48,FMV Lease,38.4,8.56,3684,Seasonal revenue pattern noted,False
+D-5190,V-1072,CU-7190,Manufacturing,industrial press,130704,760+,34,44307959,84,47,24,$1 Buyout,37.6,9.27,8658,Seasonal revenue pattern noted,True
+D-5191,V-1078,CU-7191,Manufacturing,CNC machine,1186985,720-759,11,43702839,74,51,48,Loan,25.4,8.95,73613,"New entity, limited operating history",True
+D-5192,V-1024,CU-7192,Specialty Vehicles,custom trailer,1942678,680-719,44,26828659,35,49,36,FMV Lease,25.8,8.23,104428,"Strong collateral, moderate cyclicality",True
+D-5193,V-1051,CU-7193,Manufacturing,CNC machine,430882,680-719,16,47676591,28,67,48,Working Capital,45.6,7.55,32468,"Stable revenue history, low volatility",False
+D-5194,V-1086,CU-7194,Medical Equipment,surgical equipment,1482067,660-679,23,9172604,43,62,72,$1 Buyout,30.6,8.0,117076,"Strong collateral, moderate cyclicality",True
+D-5195,V-1077,CU-7195,Material Handling,pallet jack fleet,2013627,660-679,12,36429057,40,44,48,Loan,19.0,8.48,98534,Seasonal revenue pattern noted,True
+D-5196,V-1091,CU-7196,Manufacturing,CNC machine,1868671,720-759,3,8132936,57,36,72,FMV Lease,15.8,9.06,172536,"New entity, limited operating history",True
+D-5197,V-1029,CU-7197,Medical Equipment,MRI machine,192894,660-679,20,37142576,75,28,24,Working Capital,28.6,9.66,13962,"Strong collateral, moderate cyclicality",True
+D-5198,V-1037,CU-7198,Transportation,delivery van fleet,1214105,760+,24,25082700,84,25,84,Working Capital,21.3,9.93,85148,Seasonal revenue pattern noted,True
+D-5199,V-1051,CU-7199,Manufacturing,CNC machine,2306081,760+,20,16567568,59,64,60,Loan,25.1,8.26,200059,"Strong collateral, moderate cyclicality",True
+D-5200,V-1065,CU-7200,Medical Equipment,MRI machine,1002374,720-759,20,661669,15,53,24,$1 Buyout,42.2,7.71,52176,"Moderate leverage, adequate cash flow",True
+D-5201,V-1066,CU-7201,Manufacturing,industrial press,781909,720-759,41,35243001,82,87,84,FMV Lease,39.5,8.03,70346,"Strong collateral, moderate cyclicality",True
+D-5202,V-1014,CU-7202,Transportation,refrigerated trailer,1235338,720-759,1,16671520,81,44,36,FMV Lease,18.7,9.3,55593,"New entity, limited operating history",True
+D-5203,V-1068,CU-7203,Warehouse Automation,automated guided vehicle,1898634,760+,20,12760994,13,56,48,Working Capital,36.4,7.58,167790,"New entity, limited operating history",True
+D-5204,V-1073,CU-7204,Medical Equipment,MRI machine,1099072,680-719,26,31195063,61,59,48,Working Capital,31.6,8.45,70606,"Strong collateral, moderate cyclicality",True
+D-5205,V-1023,CU-7205,Material Handling,pallet jack fleet,1259008,660-679,24,33277371,63,41,48,Loan,23.6,9.03,108680,"New entity, limited operating history",True
+D-5206,V-1030,CU-7206,Material Handling,reach truck,459628,680-719,19,47272932,78,66,24,$1 Buyout,36.0,8.58,38876,"Moderate leverage, adequate cash flow",True
+D-5207,V-1018,CU-7207,Transportation,refrigerated trailer,2068971,660-679,4,941996,19,32,24,Working Capital,17.2,8.42,132411,"Stable revenue history, low volatility",True
+D-5208,V-1070,CU-7208,Warehouse Automation,robotic picker,996179,680-719,14,8532605,59,30,72,Loan,23.9,9.28,88171,"Strong collateral, moderate cyclicality",True
+D-5209,V-1081,CU-7209,Warehouse Automation,automated guided vehicle,326435,760+,42,27943894,57,21,24,Loan,34.6,9.51,22991,"Strong collateral, moderate cyclicality",False
+D-5210,V-1089,CU-7210,Transportation,refrigerated trailer,689526,760+,30,7181664,32,38,72,FMV Lease,40.2,8.5,55732,"New entity, limited operating history",True
+D-5211,V-1044,CU-7211,Municipal Equipment,waste collection truck,622673,680-719,26,31303040,51,37,72,Loan,32.8,8.91,37983,Seasonal revenue pattern noted,True
+D-5212,V-1037,CU-7212,Transportation,delivery van fleet,387089,760+,27,20615948,74,85,60,FMV Lease,46.6,7.93,33136,"New entity, limited operating history",True
+D-5213,V-1065,CU-7213,Medical Equipment,mobile diagnostic unit,574183,760+,13,26693745,30,73,36,FMV Lease,48.4,7.41,40485,"High collateral strength, low industry risk",True
+D-5214,V-1089,CU-7214,Transportation,refrigerated trailer,1984103,720-759,13,11039221,75,75,48,$1 Buyout,23.8,8.25,199114,"Strong collateral, moderate cyclicality",True
+D-5215,V-1025,CU-7215,Transportation,semi-tractor,553530,720-759,6,28096828,39,93,84,$1 Buyout,47.7,6.99,49765,"Strong collateral, moderate cyclicality",True
+D-5216,V-1067,CU-7216,Medical Equipment,surgical equipment,2302195,620-659,18,9908561,30,88,48,FMV Lease,29.4,6.96,131934,"Stable revenue history, low volatility",True
+D-5217,V-1066,CU-7217,Manufacturing,CNC machine,1795913,680-719,13,45535676,57,81,36,$1 Buyout,28.8,7.71,75965,"Moderate leverage, adequate cash flow",True
+D-5218,V-1037,CU-7218,Transportation,delivery van fleet,1815034,760+,9,51543057,14,66,60,Loan,36.2,7.3,131626,"High collateral strength, low industry risk",True
+D-5219,V-1081,CU-7219,Warehouse Automation,conveyor system,1494024,680-719,29,41560581,27,77,72,FMV Lease,38.9,7.23,162028,"Stable revenue history, low volatility",True
+D-5220,V-1094,CU-7220,Transportation,refrigerated trailer,2148802,660-679,11,21845896,63,32,72,FMV Lease,9.7,9.3,148071,"Stable revenue history, low volatility",True
+D-5221,V-1022,CU-7221,Manufacturing,CNC machine,37958,660-679,17,19299558,12,68,60,Loan,51.8,7.2,1353,"Stable revenue history, low volatility",False
+D-5222,V-1069,CU-7222,Manufacturing,packaging line,1461685,760+,19,28066585,25,83,36,$1 Buyout,44.8,7.01,70036,"High collateral strength, low industry risk",True
+D-5223,V-1032,CU-7223,Manufacturing,industrial press,414147,660-679,15,38096412,24,91,36,FMV Lease,50.8,6.75,12652,Seasonal revenue pattern noted,False
+D-5224,V-1027,CU-7224,Warehouse Automation,conveyor system,898069,720-759,27,13645582,22,56,84,$1 Buyout,42.6,7.76,71143,"Stable revenue history, low volatility",True
+D-5225,V-1053,CU-7225,Warehouse Automation,conveyor system,1920650,720-759,8,2918339,42,80,72,$1 Buyout,30.8,7.44,119516,"Stable revenue history, low volatility",True
+D-5226,V-1024,CU-7226,Specialty Vehicles,mobile command vehicle,1336470,620-659,32,12058897,31,59,36,Working Capital,32.2,7.85,104335,Seasonal revenue pattern noted,True
+D-5227,V-1044,CU-7227,Municipal Equipment,snow plow truck,2299891,660-679,39,37882139,57,67,84,Working Capital,20.9,8.13,128261,"Moderate leverage, adequate cash flow",True
+D-5228,V-1060,CU-7228,Transportation,semi-tractor,78446,620-659,38,3071515,49,67,24,FMV Lease,43.2,7.97,7974,"Moderate leverage, adequate cash flow",False
+D-5229,V-1020,CU-7229,Medical Equipment,MRI machine,2213019,760+,11,9299426,33,51,72,$1 Buyout,25.3,8.13,243235,"High collateral strength, low industry risk",True
+D-5230,V-1023,CU-7230,Material Handling,forklift,2079127,760+,44,13763750,41,63,24,Working Capital,30.8,7.93,198235,"High collateral strength, low industry risk",True
+D-5231,V-1028,CU-7231,Manufacturing,CNC machine,1379935,720-759,27,3612513,22,32,60,Working Capital,31.8,8.48,57395,"Stable revenue history, low volatility",True
+D-5232,V-1093,CU-7232,Material Handling,reach truck,1289691,760+,16,16791894,47,42,60,$1 Buyout,31.0,8.68,85403,Seasonal revenue pattern noted,True
+D-5233,V-1051,CU-7233,Manufacturing,industrial press,2461020,720-759,22,9225850,36,75,36,FMV Lease,28.9,7.47,188287,"New entity, limited operating history",True
+D-5234,V-1036,CU-7234,Specialty Vehicles,utility bucket truck,2333691,620-659,19,47100414,41,93,72,FMV Lease,28.4,7.03,211687,Seasonal revenue pattern noted,True
+D-5235,V-1035,CU-7235,Material Handling,pallet jack fleet,920427,620-659,25,41456013,58,84,84,$1 Buyout,37.2,7.64,69087,"Stable revenue history, low volatility",True
+D-5236,V-1068,CU-7236,Warehouse Automation,conveyor system,1541792,620-659,37,27197226,22,42,60,Loan,27.7,8.18,149452,"Stable revenue history, low volatility",True
+D-5237,V-1043,CU-7237,Transportation,refrigerated trailer,1887121,720-759,42,7267210,79,66,72,Working Capital,23.8,8.6,64731,"High collateral strength, low industry risk",True
+D-5238,V-1070,CU-7238,Warehouse Automation,conveyor system,777482,720-759,19,33391598,51,23,60,Loan,29.5,9.33,80341,"High collateral strength, low industry risk",True
+D-5239,V-1098,CU-7239,Medical Equipment,surgical equipment,759622,760+,10,28821809,75,59,36,Loan,33.2,8.73,25212,"Stable revenue history, low volatility",True
+D-5240,V-1035,CU-7240,Material Handling,pallet jack fleet,1559379,760+,25,19342484,79,45,36,Working Capital,23.9,9.23,158545,"New entity, limited operating history",True
+D-5241,V-1059,CU-7241,Specialty Vehicles,mobile command vehicle,702856,760+,29,5551435,45,36,24,FMV Lease,37.0,8.82,21295,"Stable revenue history, low volatility",True
+D-5242,V-1053,CU-7242,Warehouse Automation,automated guided vehicle,1146247,680-719,14,59474641,80,29,84,$1 Buyout,18.0,9.73,93886,"Moderate leverage, adequate cash flow",True
+D-5243,V-1051,CU-7243,Manufacturing,packaging line,1869510,660-679,6,20109213,63,68,72,Working Capital,20.0,8.22,63093,"Stable revenue history, low volatility",True
+D-5244,V-1090,CU-7244,Material Handling,reach truck,492403,620-659,1,30401355,49,71,60,FMV Lease,34.3,7.85,41318,"New entity, limited operating history",True
+D-5245,V-1006,CU-7245,Specialty Vehicles,custom trailer,2167433,660-679,24,53726597,52,67,24,FMV Lease,23.2,8.03,86248,"Strong collateral, moderate cyclicality",True
+D-5246,V-1068,CU-7246,Warehouse Automation,automated guided vehicle,2202681,620-659,20,20866939,66,62,84,Working Capital,17.3,8.46,96417,Seasonal revenue pattern noted,True
+D-5247,V-1018,CU-7247,Transportation,semi-tractor,1156054,660-679,1,3409699,79,25,36,Loan,11.7,9.83,76409,Seasonal revenue pattern noted,True
+D-5248,V-1025,CU-7248,Transportation,semi-tractor,2407294,720-759,18,27089271,38,22,84,$1 Buyout,15.2,9.1,95843,"New entity, limited operating history",True
+D-5249,V-1011,CU-7249,Material Handling,forklift,1408741,760+,5,28986668,43,30,24,FMV Lease,24.3,8.96,64010,"Strong collateral, moderate cyclicality",True
+D-5250,V-1024,CU-7250,Specialty Vehicles,utility bucket truck,2003617,620-659,18,24480095,63,68,84,Loan,20.8,8.22,77369,"Moderate leverage, adequate cash flow",True
+D-5251,V-1044,CU-7251,Municipal Equipment,snow plow truck,1418598,660-679,13,18564796,29,55,24,Working Capital,30.2,7.93,100367,"New entity, limited operating history",True
+D-5252,V-1021,CU-7252,Manufacturing,packaging line,270803,720-759,22,4009709,29,82,72,$1 Buyout,54.0,7.12,27097,"High collateral strength, low industry risk",False
+D-5253,V-1036,CU-7253,Specialty Vehicles,utility bucket truck,1075187,680-719,9,39152698,53,32,84,Working Capital,23.3,9.1,63949,"Strong collateral, moderate cyclicality",True
+D-5254,V-1074,CU-7254,Municipal Equipment,waste collection truck,2176593,660-679,41,29576785,81,88,60,$1 Buyout,22.5,7.98,131792,Seasonal revenue pattern noted,True
+D-5255,V-1076,CU-7255,Transportation,delivery van fleet,1449687,760+,8,43964216,81,43,72,Working Capital,20.5,9.33,87372,Seasonal revenue pattern noted,True
+D-5256,V-1020,CU-7256,Medical Equipment,mobile diagnostic unit,294031,620-659,25,18635738,55,45,72,Loan,34.3,8.75,29112,"New entity, limited operating history",False
+D-5257,V-1067,CU-7257,Medical Equipment,mobile diagnostic unit,1909568,760+,44,14712180,29,27,60,Loan,25.9,8.77,150987,"Moderate leverage, adequate cash flow",True
+D-5258,V-1073,CU-7258,Medical Equipment,MRI machine,848583,620-659,28,59922120,32,34,24,Working Capital,30.6,8.62,54337,Seasonal revenue pattern noted,True
+D-5259,V-1026,CU-7259,Transportation,refrigerated trailer,877195,660-679,16,23944719,13,91,60,FMV Lease,48.7,6.53,49343,"Strong collateral, moderate cyclicality",True
+D-5260,V-1080,CU-7260,Medical Equipment,MRI machine,2161605,720-759,2,8972766,20,66,36,Working Capital,27.5,7.42,140550,"New entity, limited operating history",True
+D-5261,V-1059,CU-7261,Specialty Vehicles,custom trailer,1860284,720-759,11,9901333,36,80,36,$1 Buyout,33.5,7.32,179246,"Stable revenue history, low volatility",True
+D-5262,V-1028,CU-7262,Manufacturing,packaging line,859114,720-759,39,35071055,32,25,24,Loan,33.3,8.89,77233,"Strong collateral, moderate cyclicality",True
+D-5263,V-1067,CU-7263,Medical Equipment,MRI machine,521395,680-719,34,39568052,58,90,84,$1 Buyout,45.7,7.46,40486,"New entity, limited operating history",True
+D-5264,V-1066,CU-7264,Manufacturing,packaging line,2050410,660-679,29,4912782,20,90,48,$1 Buyout,36.5,6.7,131693,"New entity, limited operating history",True
+D-5265,V-1079,CU-7265,Construction,skid steer loader,2073139,620-659,7,59822473,12,66,36,FMV Lease,26.5,7.26,175269,"Stable revenue history, low volatility",True
+D-5266,V-1026,CU-7266,Transportation,semi-tractor,1808124,620-659,37,13381265,62,81,36,FMV Lease,26.8,7.81,88668,"Moderate leverage, adequate cash flow",True
+D-5267,V-1067,CU-7267,Medical Equipment,MRI machine,489040,620-659,21,55831861,52,50,72,Working Capital,34.2,8.54,32813,"New entity, limited operating history",False
+D-5268,V-1062,CU-7268,Material Handling,forklift,790767,680-719,15,41363872,13,73,36,FMV Lease,46.2,7.07,32993,"Strong collateral, moderate cyclicality",True
+D-5269,V-1056,CU-7269,Municipal Equipment,waste collection truck,1827435,680-719,8,13822383,71,40,48,FMV Lease,13.9,9.22,103242,"High collateral strength, low industry risk",True
+D-5270,V-1019,CU-7270,Transportation,delivery van fleet,1822361,660-679,2,57608562,21,47,48,Loan,22.4,8.01,126024,"Moderate leverage, adequate cash flow",True
+D-5271,V-1003,CU-7271,Warehouse Automation,conveyor system,2332193,620-659,29,57053738,71,92,24,FMV Lease,22.5,7.66,152602,"Moderate leverage, adequate cash flow",True
+D-5272,V-1066,CU-7272,Manufacturing,industrial press,1075925,660-679,5,49850202,25,93,72,FMV Lease,41.5,6.71,43395,"Moderate leverage, adequate cash flow",True
+D-5273,V-1016,CU-7273,Manufacturing,CNC machine,1850817,760+,43,16451215,71,47,72,Loan,23.0,9.01,121502,"Strong collateral, moderate cyclicality",True
+D-5274,V-1004,CU-7274,Transportation,semi-tractor,1872552,680-719,8,55919854,49,33,24,Loan,16.1,8.99,84927,"Strong collateral, moderate cyclicality",True
+D-5275,V-1065,CU-7275,Medical Equipment,surgical equipment,290076,720-759,5,44474630,14,83,24,FMV Lease,52.5,6.79,20731,"Moderate leverage, adequate cash flow",False
+D-5276,V-1010,CU-7276,Specialty Vehicles,utility bucket truck,1586939,720-759,42,12701524,61,30,24,Working Capital,21.4,9.32,104858,"High collateral strength, low industry risk",True
+D-5277,V-1058,CU-7277,Municipal Equipment,waste collection truck,2497175,720-759,1,21216915,37,88,24,$1 Buyout,25.9,7.1,250821,"Strong collateral, moderate cyclicality",True
+D-5278,V-1063,CU-7278,Construction,concrete mixer truck,1868524,680-719,14,39895310,27,45,48,Working Capital,25.4,8.19,93502,Seasonal revenue pattern noted,True
+D-5279,V-1032,CU-7279,Manufacturing,industrial press,73467,660-679,12,10520935,48,28,48,Loan,32.8,9.12,7346,"New entity, limited operating history",False
+D-5280,V-1004,CU-7280,Transportation,refrigerated trailer,1009062,620-659,35,35611814,17,61,24,$1 Buyout,38.8,7.51,56677,"Strong collateral, moderate cyclicality",True
+D-5281,V-1021,CU-7281,Manufacturing,industrial press,452467,760+,9,8991286,52,54,36,FMV Lease,39.3,8.42,29118,"Moderate leverage, adequate cash flow",False
+D-5282,V-1006,CU-7282,Specialty Vehicles,mobile command vehicle,2289385,660-679,14,12131288,81,83,72,$1 Buyout,18.4,8.13,163702,Seasonal revenue pattern noted,True
+D-5283,V-1035,CU-7283,Material Handling,pallet jack fleet,2101434,660-679,14,36518707,37,20,72,FMV Lease,13.3,9.14,155443,"Strong collateral, moderate cyclicality",True
+D-5284,V-1060,CU-7284,Transportation,delivery van fleet,1505730,620-659,13,58303094,56,72,60,FMV Lease,26.6,7.96,79847,"Strong collateral, moderate cyclicality",True
+D-5285,V-1034,CU-7285,Transportation,semi-tractor,452602,660-679,30,52776531,32,45,48,Loan,38.8,8.29,18982,Seasonal revenue pattern noted,False
+D-5286,V-1026,CU-7286,Transportation,semi-tractor,266480,660-679,8,55984940,28,71,84,FMV Lease,44.4,7.43,26738,"Strong collateral, moderate cyclicality",False
+D-5287,V-1015,CU-7287,Municipal Equipment,waste collection truck,61595,720-759,38,19761665,19,96,60,$1 Buyout,61.6,6.5,6039,"Moderate leverage, adequate cash flow",False
+D-5288,V-1047,CU-7288,Municipal Equipment,snow plow truck,970641,720-759,15,43102428,63,94,36,FMV Lease,41.7,7.44,67131,Seasonal revenue pattern noted,True
+D-5289,V-1062,CU-7289,Material Handling,pallet jack fleet,1075423,720-759,26,863312,52,69,72,Loan,38.1,7.97,67856,"Stable revenue history, low volatility",True
+D-5290,V-1058,CU-7290,Municipal Equipment,snow plow truck,1195368,760+,3,53867834,78,62,60,$1 Buyout,26.8,8.7,41365,"New entity, limited operating history",True
+D-5291,V-1060,CU-7291,Transportation,refrigerated trailer,1081442,660-679,3,42739994,31,70,72,$1 Buyout,33.9,7.52,52068,"Strong collateral, moderate cyclicality",True
+D-5292,V-1045,CU-7292,Material Handling,reach truck,2091548,760+,4,26741657,33,70,60,FMV Lease,29.2,7.56,64486,Seasonal revenue pattern noted,True
+D-5293,V-1061,CU-7293,Municipal Equipment,snow plow truck,1841101,720-759,3,18428407,41,34,72,Working Capital,18.8,8.8,65709,Seasonal revenue pattern noted,True
+D-5294,V-1012,CU-7294,Material Handling,forklift,1676706,680-719,32,3172079,52,50,36,Working Capital,25.3,8.54,155457,"New entity, limited operating history",True
+D-5295,V-1027,CU-7295,Warehouse Automation,robotic picker,580458,720-759,26,5151502,42,34,84,Working Capital,36.3,8.82,38073,"High collateral strength, low industry risk",True
+D-5296,V-1019,CU-7296,Transportation,delivery van fleet,732521,660-679,9,54738733,69,30,72,Loan,21.6,9.48,22877,"Stable revenue history, low volatility",True
+D-5297,V-1053,CU-7297,Warehouse Automation,conveyor system,338165,620-659,31,15651379,76,71,36,$1 Buyout,36.2,8.39,26787,Seasonal revenue pattern noted,True
+D-5298,V-1069,CU-7298,Manufacturing,packaging line,1379614,660-679,23,54256305,22,65,36,Working Capital,36.6,7.49,82230,Seasonal revenue pattern noted,True
+D-5299,V-1053,CU-7299,Warehouse Automation,automated guided vehicle,445672,660-679,26,25407910,11,25,60,FMV Lease,38.1,8.47,40799,Seasonal revenue pattern noted,False
+D-5300,V-1026,CU-7300,Transportation,delivery van fleet,277330,680-719,24,51379645,66,42,36,FMV Lease,34.5,9.06,28302,Seasonal revenue pattern noted,True
+D-5301,V-1060,CU-7301,Transportation,refrigerated trailer,2061831,620-659,5,4078032,66,61,24,$1 Buyout,13.9,8.49,210943,Seasonal revenue pattern noted,True
+D-5302,V-1078,CU-7302,Manufacturing,CNC machine,1545976,620-659,34,33164287,83,73,60,FMV Lease,23.2,8.47,148567,"Stable revenue history, low volatility",True
+D-5303,V-1100,CU-7303,Material Handling,pallet jack fleet,259373,760+,34,4141950,15,89,24,$1 Buyout,60.7,6.63,26073,"High collateral strength, low industry risk",False
+D-5304,V-1100,CU-7304,Material Handling,pallet jack fleet,2267188,660-679,14,16747997,76,73,72,FMV Lease,17.1,8.33,240738,Seasonal revenue pattern noted,True
+D-5305,V-1062,CU-7305,Material Handling,reach truck,1675067,620-659,17,43258627,58,81,84,$1 Buyout,28.0,7.73,141383,"Strong collateral, moderate cyclicality",True
+D-5306,V-1001,CU-7306,Specialty Vehicles,utility bucket truck,2385635,620-659,43,58054574,12,49,36,Working Capital,23.0,7.77,215257,"Strong collateral, moderate cyclicality",True
+D-5307,V-1033,CU-7307,Construction,skid steer loader,370031,720-759,22,14609236,13,26,36,Working Capital,42.2,8.48,33144,Seasonal revenue pattern noted,False
+D-5308,V-1083,CU-7308,Manufacturing,packaging line,1042031,680-719,16,37093533,36,78,72,$1 Buyout,40.7,7.38,51501,Seasonal revenue pattern noted,True
+D-5309,V-1053,CU-7309,Warehouse Automation,robotic picker,570259,660-679,32,33074182,64,26,24,$1 Buyout,26.5,9.5,62470,"Stable revenue history, low volatility",True
+D-5310,V-1047,CU-7310,Municipal Equipment,street sweeper,2167155,680-719,33,52789783,71,83,36,FMV Lease,24.9,7.93,207178,"Moderate leverage, adequate cash flow",True
+D-5311,V-1034,CU-7311,Transportation,refrigerated trailer,298748,620-659,34,37640206,48,90,60,FMV Lease,46.9,7.26,18855,"Moderate leverage, adequate cash flow",False
+D-5312,V-1061,CU-7312,Municipal Equipment,waste collection truck,1904284,720-759,23,43695971,62,84,60,FMV Lease,31.6,7.72,172139,"High collateral strength, low industry risk",True
+D-5313,V-1078,CU-7313,Manufacturing,CNC machine,1702339,620-659,32,31560542,69,43,48,FMV Lease,16.9,9.09,98835,"New entity, limited operating history",True
+D-5314,V-1051,CU-7314,Manufacturing,industrial press,2116117,720-759,32,10687057,37,32,48,Loan,21.4,8.78,105496,"High collateral strength, low industry risk",True
+D-5315,V-1052,CU-7315,Manufacturing,packaging line,1682284,720-759,14,20172145,59,62,36,FMV Lease,27.1,8.32,168092,"High collateral strength, low industry risk",True
+D-5316,V-1089,CU-7316,Transportation,delivery van fleet,508121,680-719,17,20169644,30,64,24,$1 Buyout,44.0,7.68,51389,Seasonal revenue pattern noted,True
+D-5317,V-1088,CU-7317,Transportation,refrigerated trailer,263761,660-679,35,59693225,74,21,84,$1 Buyout,26.3,9.85,8827,"Moderate leverage, adequate cash flow",True
+D-5318,V-1085,CU-7318,Specialty Vehicles,custom trailer,1291590,680-719,25,15371340,55,22,36,Loan,21.6,9.44,114634,"Moderate leverage, adequate cash flow",True
+D-5319,V-1058,CU-7319,Municipal Equipment,snow plow truck,2068263,660-679,32,7959350,24,69,60,$1 Buyout,30.3,7.41,81809,"Strong collateral, moderate cyclicality",True
+D-5320,V-1008,CU-7320,Manufacturing,industrial press,1202310,620-659,27,10831215,63,41,36,$1 Buyout,22.6,9.03,57566,"Moderate leverage, adequate cash flow",True
+D-5321,V-1072,CU-7321,Manufacturing,CNC machine,1238862,760+,2,15855988,21,85,84,$1 Buyout,43.3,6.87,95492,"Stable revenue history, low volatility",True
+D-5322,V-1052,CU-7322,Manufacturing,CNC machine,2120666,680-719,35,7261261,73,61,24,Working Capital,19.4,8.63,204982,"High collateral strength, low industry risk",True
+D-5323,V-1003,CU-7323,Warehouse Automation,automated guided vehicle,358851,720-759,21,52918905,57,68,72,Loan,44.0,8.1,14603,"Moderate leverage, adequate cash flow",False
+D-5324,V-1097,CU-7324,Transportation,semi-tractor,275422,680-719,12,16069197,54,82,60,$1 Buyout,44.5,7.62,27405,"Stable revenue history, low volatility",False
+D-5325,V-1054,CU-7325,Manufacturing,industrial press,38196,680-719,33,18349883,52,33,60,Working Capital,37.5,9.05,3643,Seasonal revenue pattern noted,False
+D-5326,V-1025,CU-7326,Transportation,refrigerated trailer,2481259,620-659,11,18773191,28,40,36,Loan,13.9,8.36,122040,"New entity, limited operating history",True
+D-5327,V-1064,CU-7327,Manufacturing,CNC machine,2092525,720-759,31,35781073,21,83,84,FMV Lease,37.6,6.93,72327,"High collateral strength, low industry risk",True
+D-5328,V-1067,CU-7328,Medical Equipment,mobile diagnostic unit,930402,720-759,16,27507721,44,23,60,Loan,28.4,9.19,75627,"Moderate leverage, adequate cash flow",True
+D-5329,V-1055,CU-7329,Medical Equipment,MRI machine,202080,680-719,14,1161757,21,58,72,FMV Lease,46.5,7.68,17288,"Stable revenue history, low volatility",False
+D-5330,V-1025,CU-7330,Transportation,refrigerated trailer,1935398,620-659,28,48013217,38,23,36,Loan,15.8,9.07,212182,"Stable revenue history, low volatility",True
+D-5331,V-1097,CU-7331,Transportation,refrigerated trailer,564240,720-759,16,9868267,59,59,72,FMV Lease,38.1,8.41,54275,"High collateral strength, low industry risk",True
+D-5332,V-1034,CU-7332,Transportation,semi-tractor,1672730,720-759,2,22867501,81,57,48,Loan,17.9,8.91,142225,"Moderate leverage, adequate cash flow",True
+D-5333,V-1097,CU-7333,Transportation,semi-tractor,2271243,760+,17,34966456,71,87,60,$1 Buyout,27.9,7.81,150897,"Strong collateral, moderate cyclicality",True
+D-5334,V-1060,CU-7334,Transportation,delivery van fleet,403725,680-719,3,30070469,59,86,48,$1 Buyout,40.6,7.6,36660,Seasonal revenue pattern noted,False
+D-5335,V-1071,CU-7335,Manufacturing,industrial press,40191,620-659,6,3802427,21,84,60,Working Capital,49.2,6.9,4256,Seasonal revenue pattern noted,False
+D-5336,V-1052,CU-7336,Manufacturing,CNC machine,345321,760+,39,50366636,75,31,72,FMV Lease,33.3,9.57,35880,"Stable revenue history, low volatility",True
+D-5337,V-1043,CU-7337,Transportation,delivery van fleet,1148122,660-679,6,1531866,84,88,48,FMV Lease,28.0,8.04,54659,"Moderate leverage, adequate cash flow",True
+D-5338,V-1043,CU-7338,Transportation,refrigerated trailer,1141498,720-759,35,59801022,49,50,24,Working Capital,33.3,8.48,43018,"Stable revenue history, low volatility",True
+D-5339,V-1027,CU-7339,Warehouse Automation,automated guided vehicle,1262799,720-759,24,50989219,26,22,48,$1 Buyout,29.7,8.86,51438,"High collateral strength, low industry risk",True
+D-5340,V-1058,CU-7340,Municipal Equipment,street sweeper,2023339,620-659,28,24367652,21,51,84,Working Capital,25.3,7.89,201528,"Stable revenue history, low volatility",True
+D-5341,V-1049,CU-7341,Warehouse Automation,automated guided vehicle,577096,620-659,7,55139551,13,21,36,FMV Lease,30.0,8.63,54749,"Strong collateral, moderate cyclicality",True
+D-5342,V-1053,CU-7342,Warehouse Automation,conveyor system,1570220,720-759,4,51412642,24,22,48,FMV Lease,22.2,8.82,57569,Seasonal revenue pattern noted,True
+D-5343,V-1010,CU-7343,Specialty Vehicles,utility bucket truck,2003936,680-719,11,21112997,64,25,48,FMV Lease,10.7,9.53,158914,"Strong collateral, moderate cyclicality",True
+D-5344,V-1061,CU-7344,Municipal Equipment,snow plow truck,2431568,720-759,3,32390984,57,30,48,Loan,8.7,9.24,111417,"High collateral strength, low industry risk",True
+D-5345,V-1085,CU-7345,Specialty Vehicles,mobile command vehicle,2090376,720-759,43,58792500,19,48,48,Working Capital,29.3,7.94,76898,"High collateral strength, low industry risk",True
+D-5346,V-1039,CU-7346,Construction,excavator,664012,660-679,19,45831450,39,30,84,Working Capital,31.3,8.88,19942,"Strong collateral, moderate cyclicality",True
+D-5347,V-1051,CU-7347,Manufacturing,CNC machine,1721942,660-679,16,4258875,33,39,84,FMV Lease,23.2,8.49,125330,"Strong collateral, moderate cyclicality",True
+D-5348,V-1011,CU-7348,Material Handling,pallet jack fleet,1608356,660-679,32,16028300,34,39,36,Working Capital,25.4,8.51,72764,"Stable revenue history, low volatility",True
+D-5349,V-1017,CU-7349,Warehouse Automation,conveyor system,485426,680-719,7,6024008,58,67,72,Working Capital,36.4,8.15,27236,"Moderate leverage, adequate cash flow",False
+D-5350,V-1092,CU-7350,Material Handling,reach truck,1837013,720-759,32,21699802,31,52,72,Loan,30.4,8.06,121431,"Strong collateral, moderate cyclicality",True
+D-5351,V-1027,CU-7351,Warehouse Automation,conveyor system,2329774,620-659,31,33842262,35,64,36,Working Capital,22.7,7.78,191485,"High collateral strength, low industry risk",True
+D-5352,V-1074,CU-7352,Municipal Equipment,street sweeper,874057,680-719,31,58864562,41,50,72,$1 Buyout,35.6,8.32,55977,Seasonal revenue pattern noted,True
+D-5353,V-1053,CU-7353,Warehouse Automation,robotic picker,907573,720-759,17,26018576,12,61,48,Working Capital,44.9,7.41,75188,"Stable revenue history, low volatility",True
+D-5354,V-1009,CU-7354,Specialty Vehicles,utility bucket truck,1802854,720-759,12,37485617,55,85,36,FMV Lease,31.8,7.55,124176,"Moderate leverage, adequate cash flow",True
+D-5355,V-1005,CU-7355,Transportation,refrigerated trailer,1047751,680-719,7,27758939,84,59,72,Loan,23.6,8.91,78270,"Stable revenue history, low volatility",True
+D-5356,V-1029,CU-7356,Medical Equipment,MRI machine,1698226,620-659,18,17607425,12,85,60,$1 Buyout,38.3,6.69,102843,"High collateral strength, low industry risk",True
+D-5357,V-1060,CU-7357,Transportation,refrigerated trailer,630479,660-679,24,41828376,24,54,24,$1 Buyout,40.9,7.86,29807,"Stable revenue history, low volatility",True
+D-5358,V-1057,CU-7358,Material Handling,reach truck,377650,680-719,5,29286881,33,55,60,$1 Buyout,38.9,8.01,38759,Seasonal revenue pattern noted,False
+D-5359,V-1049,CU-7359,Warehouse Automation,robotic picker,2048969,760+,16,4782836,41,72,36,$1 Buyout,32.1,7.66,154232,"High collateral strength, low industry risk",True
+D-5360,V-1003,CU-7360,Warehouse Automation,robotic picker,107457,620-659,35,10272180,16,93,60,$1 Buyout,56.0,6.53,6478,"Stable revenue history, low volatility",False
+D-5361,V-1084,CU-7361,Manufacturing,CNC machine,523729,680-719,16,54788189,78,70,48,Working Capital,35.5,8.46,35914,"Moderate leverage, adequate cash flow",True
+D-5362,V-1025,CU-7362,Transportation,refrigerated trailer,2214015,680-719,3,42354413,43,85,24,FMV Lease,25.4,7.31,208308,"Strong collateral, moderate cyclicality",True
+D-5363,V-1017,CU-7363,Warehouse Automation,robotic picker,1161369,620-659,10,35745006,11,22,48,Loan,25.7,8.56,95828,"Stable revenue history, low volatility",True
+D-5364,V-1075,CU-7364,Manufacturing,CNC machine,162437,660-679,12,23555893,16,85,72,$1 Buyout,52.5,6.77,11431,Seasonal revenue pattern noted,False
+D-5365,V-1027,CU-7365,Warehouse Automation,automated guided vehicle,2228586,660-679,32,55733129,78,97,60,$1 Buyout,24.9,7.65,210288,Seasonal revenue pattern noted,True
+D-5366,V-1065,CU-7366,Medical Equipment,surgical equipment,707969,680-719,9,30124650,49,32,84,$1 Buyout,27.8,9.02,26272,"Strong collateral, moderate cyclicality",True
+D-5367,V-1070,CU-7367,Warehouse Automation,automated guided vehicle,2123809,620-659,32,9659408,73,94,48,Loan,24.7,7.64,181264,"High collateral strength, low industry risk",True
+D-5368,V-1007,CU-7368,Municipal Equipment,snow plow truck,1770626,680-719,22,36139485,27,49,72,Working Capital,29.1,8.07,68686,"High collateral strength, low industry risk",True
+D-5369,V-1038,CU-7369,Municipal Equipment,snow plow truck,2118650,620-659,26,24362012,28,54,24,Working Capital,23.7,7.94,149866,"New entity, limited operating history",True
+D-5370,V-1085,CU-7370,Specialty Vehicles,custom trailer,956931,720-759,19,20415779,21,75,60,$1 Buyout,46.7,7.17,96137,"New entity, limited operating history",True
+D-5371,V-1046,CU-7371,Construction,excavator,720904,760+,43,43704923,47,73,60,$1 Buyout,45.6,7.75,74643,"Moderate leverage, adequate cash flow",True
+D-5372,V-1040,CU-7372,Material Handling,forklift,694912,680-719,22,19892223,80,59,84,$1 Buyout,31.8,8.83,40204,"High collateral strength, low industry risk",True
+D-5373,V-1092,CU-7373,Material Handling,reach truck,335686,680-719,39,21733066,42,36,48,Working Capital,37.2,8.76,33734,"Stable revenue history, low volatility",False
+D-5374,V-1006,CU-7374,Specialty Vehicles,mobile command vehicle,2433729,660-679,13,12507142,32,88,72,FMV Lease,27.7,7.0,163122,"Moderate leverage, adequate cash flow",True
+D-5375,V-1014,CU-7375,Transportation,refrigerated trailer,1651549,760+,34,10647609,75,41,24,FMV Lease,22.7,9.27,178531,"Stable revenue history, low volatility",True
+D-5376,V-1042,CU-7376,Material Handling,pallet jack fleet,1570661,620-659,15,8260947,55,79,48,FMV Lease,28.5,7.73,117091,"High collateral strength, low industry risk",True
+D-5377,V-1082,CU-7377,Medical Equipment,mobile diagnostic unit,415301,660-679,1,31620659,24,76,36,$1 Buyout,42.8,7.2,19394,"High collateral strength, low industry risk",True
+D-5378,V-1014,CU-7378,Transportation,semi-tractor,59747,660-679,34,26210079,81,61,84,FMV Lease,37.0,8.79,3942,"Stable revenue history, low volatility",True
+D-5379,V-1012,CU-7379,Material Handling,forklift,1731894,760+,16,31810873,60,81,36,Loan,33.7,7.77,67814,"Stable revenue history, low volatility",True
+D-5380,V-1040,CU-7380,Material Handling,forklift,1174765,760+,19,26664880,18,91,24,$1 Buyout,51.1,6.63,71757,"High collateral strength, low industry risk",True
+D-5381,V-1087,CU-7381,Manufacturing,packaging line,2138012,660-679,26,29845280,78,85,72,FMV Lease,22.8,8.01,90330,"Stable revenue history, low volatility",True
+D-5382,V-1070,CU-7382,Warehouse Automation,robotic picker,1179576,620-659,34,17930216,31,58,72,Loan,33.5,7.88,98357,"Moderate leverage, adequate cash flow",True
+D-5383,V-1074,CU-7383,Municipal Equipment,waste collection truck,1813642,680-719,23,42858441,26,77,36,FMV Lease,35.9,7.21,135075,"New entity, limited operating history",True
+D-5384,V-1086,CU-7384,Medical Equipment,surgical equipment,635063,760+,42,52014642,40,67,72,Working Capital,46.4,7.79,47931,"High collateral strength, low industry risk",True
+D-5385,V-1012,CU-7385,Material Handling,pallet jack fleet,127895,760+,19,15034729,36,79,72,Loan,55.0,7.35,12722,"Moderate leverage, adequate cash flow",False
+D-5386,V-1001,CU-7386,Specialty Vehicles,utility bucket truck,2222931,760+,12,39645836,11,97,48,$1 Buyout,41.4,6.31,217696,"High collateral strength, low industry risk",True
+D-5387,V-1017,CU-7387,Warehouse Automation,automated guided vehicle,2121980,620-659,20,28480646,38,65,24,Working Capital,24.4,7.81,119168,"High collateral strength, low industry risk",True
+D-5388,V-1054,CU-7388,Manufacturing,CNC machine,1935893,760+,2,56584608,13,65,84,Loan,32.9,7.31,179866,"Strong collateral, moderate cyclicality",True
+D-5389,V-1079,CU-7389,Construction,excavator,1883985,620-659,7,28325874,64,70,72,FMV Lease,19.0,8.18,102332,Seasonal revenue pattern noted,True
+D-5390,V-1025,CU-7390,Transportation,semi-tractor,125476,680-719,10,20743374,84,43,36,FMV Lease,29.7,9.39,8913,"Strong collateral, moderate cyclicality",True
+D-5391,V-1030,CU-7391,Material Handling,forklift,2481072,660-679,32,3324797,43,33,48,FMV Lease,13.3,8.87,190956,"High collateral strength, low industry risk",True
+D-5392,V-1093,CU-7392,Material Handling,forklift,2232380,720-759,11,55402621,48,40,24,Working Capital,17.4,8.76,73316,"High collateral strength, low industry risk",True
+D-5393,V-1005,CU-7393,Transportation,semi-tractor,710744,720-759,38,14644988,72,26,72,Loan,27.0,9.66,69883,"Moderate leverage, adequate cash flow",True
+D-5394,V-1015,CU-7394,Municipal Equipment,waste collection truck,2190464,720-759,20,21358243,18,93,36,FMV Lease,39.7,6.57,186685,"High collateral strength, low industry risk",True
+D-5395,V-1077,CU-7395,Material Handling,reach truck,1547195,680-719,40,42048948,49,70,36,Loan,32.2,7.88,123746,"Stable revenue history, low volatility",True
+D-5396,V-1045,CU-7396,Material Handling,pallet jack fleet,1897671,680-719,43,49297926,55,78,84,FMV Lease,29.5,7.76,129651,"Stable revenue history, low volatility",True
+D-5397,V-1057,CU-7397,Material Handling,reach truck,2417342,620-659,39,30967807,29,74,48,$1 Buyout,25.5,7.36,265814,"Moderate leverage, adequate cash flow",True
+D-5398,V-1035,CU-7398,Material Handling,forklift,622341,760+,5,23824557,11,28,36,Working Capital,38.1,8.38,26629,"Moderate leverage, adequate cash flow",True
+D-5399,V-1074,CU-7399,Municipal Equipment,street sweeper,277427,720-759,10,6782859,10,75,84,FMV Lease,53.0,6.95,19630,"Strong collateral, moderate cyclicality",False
+D-5400,V-1019,CU-7400,Transportation,delivery van fleet,326581,760+,19,51143475,28,40,60,Loan,44.8,8.36,9872,"Strong collateral, moderate cyclicality",False
+D-5401,V-1043,CU-7401,Transportation,refrigerated trailer,46149,660-679,29,35105951,25,74,84,$1 Buyout,51.5,7.28,1607,Seasonal revenue pattern noted,False
+D-5402,V-1065,CU-7402,Medical Equipment,mobile diagnostic unit,1984280,680-719,12,7586253,62,81,24,FMV Lease,25.6,7.81,189420,"High collateral strength, low industry risk",True
+D-5403,V-1021,CU-7403,Manufacturing,industrial press,857494,720-759,5,4598147,11,91,60,FMV Lease,49.5,6.49,71045,Seasonal revenue pattern noted,True
+D-5404,V-1063,CU-7404,Construction,concrete mixer truck,1319860,720-759,23,22801953,54,94,60,FMV Lease,41.5,7.26,74698,"Moderate leverage, adequate cash flow",True
+D-5405,V-1089,CU-7405,Transportation,semi-tractor,352427,760+,12,43023065,70,57,84,FMV Lease,38.3,8.69,34390,"Strong collateral, moderate cyclicality",True
+D-5406,V-1037,CU-7406,Transportation,delivery van fleet,811890,720-759,20,41078217,20,53,60,Working Capital,43.1,7.81,26699,"Strong collateral, moderate cyclicality",True
+D-5407,V-1046,CU-7407,Construction,concrete mixer truck,1656421,620-659,27,49521710,26,47,84,FMV Lease,27.0,8.11,167096,"New entity, limited operating history",True
+D-5408,V-1056,CU-7408,Municipal Equipment,street sweeper,1196588,680-719,3,53574913,71,55,48,FMV Lease,22.5,8.77,68724,"New entity, limited operating history",True
+D-5409,V-1013,CU-7409,Transportation,refrigerated trailer,1808647,680-719,11,37493432,83,29,60,$1 Buyout,9.9,9.79,125760,"New entity, limited operating history",True
+D-5410,V-1017,CU-7410,Warehouse Automation,conveyor system,1335976,680-719,7,9537016,74,44,60,Loan,18.9,9.16,107067,Seasonal revenue pattern noted,True
+D-5411,V-1063,CU-7411,Construction,excavator,2103832,720-759,28,27132592,39,49,48,$1 Buyout,25.4,8.31,84878,"New entity, limited operating history",True
+D-5412,V-1003,CU-7412,Warehouse Automation,conveyor system,100910,660-679,13,45188846,53,82,60,$1 Buyout,45.3,7.6,9453,"New entity, limited operating history",False
+D-5413,V-1010,CU-7413,Specialty Vehicles,mobile command vehicle,2442860,620-659,27,47612937,34,66,24,FMV Lease,22.3,7.7,85131,"Moderate leverage, adequate cash flow",True
+D-5414,V-1001,CU-7414,Specialty Vehicles,utility bucket truck,250732,660-679,27,31694154,44,73,24,FMV Lease,45.4,7.69,12957,"Moderate leverage, adequate cash flow",False
+D-5415,V-1060,CU-7415,Transportation,semi-tractor,1104266,760+,4,47984105,76,52,84,FMV Lease,26.0,8.96,37012,"High collateral strength, low industry risk",True
+D-5416,V-1060,CU-7416,Transportation,semi-tractor,1699551,760+,14,38680432,72,57,48,Working Capital,25.1,8.73,104272,"New entity, limited operating history",True
+D-5417,V-1009,CU-7417,Specialty Vehicles,mobile command vehicle,1169745,680-719,43,31128448,38,50,24,Loan,33.2,8.26,68304,"Moderate leverage, adequate cash flow",True
+D-5418,V-1028,CU-7418,Manufacturing,packaging line,969598,660-679,28,3932558,59,59,24,$1 Buyout,31.8,8.41,84878,"Moderate leverage, adequate cash flow",True
+D-5419,V-1025,CU-7419,Transportation,delivery van fleet,946385,760+,15,42946223,53,69,36,Loan,39.7,7.99,86892,"Stable revenue history, low volatility",True
+D-5420,V-1012,CU-7420,Material Handling,pallet jack fleet,407882,680-719,18,39940431,46,49,24,Working Capital,38.4,8.45,29409,"Strong collateral, moderate cyclicality",False
+D-5421,V-1096,CU-7421,Warehouse Automation,conveyor system,1069547,760+,8,17361810,35,28,72,Loan,29.7,8.86,48536,"Moderate leverage, adequate cash flow",True
+D-5422,V-1064,CU-7422,Manufacturing,CNC machine,487379,620-659,43,39596946,80,58,24,$1 Buyout,30.6,8.86,37016,"New entity, limited operating history",True
+D-5423,V-1056,CU-7423,Municipal Equipment,street sweeper,52214,720-759,28,44758062,47,68,84,FMV Lease,49.1,7.9,5633,"Stable revenue history, low volatility",False
+D-5424,V-1041,CU-7424,Construction,excavator,418381,660-679,28,59007777,77,74,24,$1 Buyout,37.4,8.32,36744,"New entity, limited operating history",True
+D-5425,V-1026,CU-7425,Transportation,delivery van fleet,213220,720-759,10,25227152,25,94,48,FMV Lease,55.4,6.68,18494,"New entity, limited operating history",False
+D-5426,V-1041,CU-7426,Construction,excavator,361680,620-659,11,19886269,26,28,48,$1 Buyout,32.5,8.68,37057,"New entity, limited operating history",False
+D-5427,V-1009,CU-7427,Specialty Vehicles,mobile command vehicle,822020,680-719,16,31201143,13,70,60,Loan,45.5,7.16,69442,"New entity, limited operating history",True
+D-5428,V-1057,CU-7428,Material Handling,pallet jack fleet,1103190,620-659,10,30154043,11,45,48,Loan,32.0,7.87,42690,Seasonal revenue pattern noted,True
+D-5429,V-1007,CU-7429,Municipal Equipment,street sweeper,1635663,680-719,36,56257484,81,53,48,Loan,20.7,9.03,128708,"New entity, limited operating history",True
+D-5430,V-1063,CU-7430,Construction,concrete mixer truck,1561527,680-719,3,12837288,21,29,36,Working Capital,22.3,8.55,48575,Seasonal revenue pattern noted,True
+D-5431,V-1061,CU-7431,Municipal Equipment,waste collection truck,2369472,680-719,24,41838284,33,57,48,Loan,24.0,7.95,212372,"Moderate leverage, adequate cash flow",True
+D-5432,V-1081,CU-7432,Warehouse Automation,robotic picker,2468540,720-759,33,36286238,59,77,48,$1 Buyout,24.8,7.87,248975,"New entity, limited operating history",True
+D-5433,V-1005,CU-7433,Transportation,refrigerated trailer,711521,720-759,27,45145155,69,52,48,Loan,34.1,8.82,30967,"New entity, limited operating history",True
+D-5434,V-1027,CU-7434,Warehouse Automation,robotic picker,2281660,620-659,43,14716241,64,64,36,$1 Buyout,17.4,8.36,185993,"Strong collateral, moderate cyclicality",True
+D-5435,V-1071,CU-7435,Manufacturing,packaging line,2265284,760+,3,16468278,63,58,60,Loan,18.1,8.52,176072,"New entity, limited operating history",True
+D-5436,V-1078,CU-7436,Manufacturing,packaging line,1812984,720-759,32,43004017,76,66,72,Working Capital,25.2,8.54,71677,"High collateral strength, low industry risk",True
+D-5437,V-1043,CU-7437,Transportation,refrigerated trailer,1200892,720-759,13,33137235,37,90,36,FMV Lease,43.0,7.04,91401,"New entity, limited operating history",True
+D-5438,V-1040,CU-7438,Material Handling,pallet jack fleet,253306,760+,24,10639866,54,64,60,Loan,46.7,8.16,14926,"Moderate leverage, adequate cash flow",False
+D-5439,V-1025,CU-7439,Transportation,semi-tractor,2378781,660-679,2,49296487,24,81,60,$1 Buyout,24.8,7.05,255731,Seasonal revenue pattern noted,True
+D-5440,V-1058,CU-7440,Municipal Equipment,waste collection truck,1919627,660-679,14,37863116,54,24,24,FMV Lease,12.7,9.36,66459,"Strong collateral, moderate cyclicality",True
+D-5441,V-1008,CU-7441,Manufacturing,industrial press,2268783,660-679,23,47874436,72,77,60,$1 Buyout,20.7,8.13,202747,"New entity, limited operating history",True
+D-5442,V-1075,CU-7442,Manufacturing,industrial press,2255412,680-719,24,53442704,44,83,60,FMV Lease,29.4,7.39,67895,"High collateral strength, low industry risk",True
+D-5443,V-1054,CU-7443,Manufacturing,industrial press,2441709,620-659,1,43173533,28,95,60,FMV Lease,25.0,6.71,78512,"Strong collateral, moderate cyclicality",True
+D-5444,V-1056,CU-7444,Municipal Equipment,snow plow truck,2466979,680-719,15,29117407,17,60,84,$1 Buyout,25.4,7.54,123558,"High collateral strength, low industry risk",True
+D-5445,V-1062,CU-7445,Material Handling,reach truck,2250736,760+,11,12832197,19,32,24,Loan,23.0,8.42,86013,"Moderate leverage, adequate cash flow",True
+D-5446,V-1074,CU-7446,Municipal Equipment,waste collection truck,2219251,660-679,30,12084565,16,38,84,FMV Lease,22.6,8.18,237432,"Strong collateral, moderate cyclicality",True
+D-5447,V-1039,CU-7447,Construction,excavator,824591,680-719,13,58785848,26,48,60,Loan,36.5,8.08,32987,"New entity, limited operating history",True
+D-5448,V-1032,CU-7448,Manufacturing,industrial press,363797,760+,26,24576237,22,20,24,$1 Buyout,41.0,8.84,12713,"New entity, limited operating history",False
+D-5449,V-1013,CU-7449,Transportation,semi-tractor,1803417,760+,42,25792820,63,71,72,FMV Lease,31.1,8.13,130542,"Stable revenue history, low volatility",True
+D-5450,V-1080,CU-7450,Medical Equipment,surgical equipment,1162604,760+,44,7200054,81,83,36,$1 Buyout,36.9,8.13,108812,"Stable revenue history, low volatility",True
+D-5451,V-1094,CU-7451,Transportation,refrigerated trailer,1895523,720-759,33,16512452,23,45,48,$1 Buyout,29.7,8.11,143874,Seasonal revenue pattern noted,True
+D-5452,V-1050,CU-7452,Manufacturing,CNC machine,1695234,720-759,12,28889165,35,38,72,Loan,25.1,8.56,85591,"Moderate leverage, adequate cash flow",True
+D-5453,V-1058,CU-7453,Municipal Equipment,street sweeper,169819,720-759,2,38592648,52,46,36,$1 Buyout,36.0,8.66,18108,"High collateral strength, low industry risk",True
+D-5454,V-1059,CU-7454,Specialty Vehicles,custom trailer,1702596,620-659,36,53813888,38,73,60,FMV Lease,30.6,7.57,139865,"New entity, limited operating history",True
+D-5455,V-1065,CU-7455,Medical Equipment,mobile diagnostic unit,2389486,620-659,39,17662942,84,44,72,$1 Buyout,7.3,9.36,234410,"Stable revenue history, low volatility",True
+D-5456,V-1098,CU-7456,Medical Equipment,MRI machine,1668984,680-719,6,25514317,33,72,60,Loan,30.5,7.5,145051,"Moderate leverage, adequate cash flow",True
+D-5457,V-1016,CU-7457,Manufacturing,industrial press,1063717,660-679,34,5964406,73,76,72,FMV Lease,32.3,8.18,96909,"Moderate leverage, adequate cash flow",True
+D-5458,V-1031,CU-7458,Material Handling,pallet jack fleet,1402825,720-759,33,59955816,53,83,24,$1 Buyout,38.1,7.57,149207,"New entity, limited operating history",True
+D-5459,V-1020,CU-7459,Medical Equipment,mobile diagnostic unit,426167,760+,20,34372144,69,92,60,FMV Lease,48.9,7.62,37261,"Stable revenue history, low volatility",True
+D-5460,V-1050,CU-7460,Manufacturing,industrial press,69184,680-719,23,32856586,65,70,84,Loan,43.8,8.2,2714,Seasonal revenue pattern noted,False
+D-5461,V-1098,CU-7461,Medical Equipment,surgical equipment,2306997,680-719,12,26354052,61,47,36,Loan,14.1,8.81,143549,"Stable revenue history, low volatility",True
+D-5462,V-1065,CU-7462,Medical Equipment,MRI machine,419948,660-679,29,31739866,30,63,24,$1 Buyout,44.1,7.71,39339,Seasonal revenue pattern noted,False
+D-5463,V-1062,CU-7463,Material Handling,pallet jack fleet,2211524,620-659,32,41645446,38,46,84,FMV Lease,18.8,8.38,240119,"High collateral strength, low industry risk",True
+D-5464,V-1100,CU-7464,Material Handling,pallet jack fleet,1366265,680-719,2,10666962,56,60,84,Working Capital,24.7,8.32,112989,"High collateral strength, low industry risk",True
+D-5465,V-1055,CU-7465,Medical Equipment,MRI machine,184633,760+,31,43020765,30,35,36,FMV Lease,44.9,8.55,8465,"High collateral strength, low industry risk",False
+D-5466,V-1080,CU-7466,Medical Equipment,MRI machine,1653325,620-659,5,1905311,33,34,72,Working Capital,17.9,8.64,89675,"Stable revenue history, low volatility",True
+D-5467,V-1077,CU-7467,Material Handling,reach truck,944024,620-659,27,46982132,37,68,72,Working Capital,37.2,7.7,71295,"Strong collateral, moderate cyclicality",True
+D-5468,V-1029,CU-7468,Medical Equipment,surgical equipment,1763414,720-759,21,59235675,75,35,72,Working Capital,18.1,9.45,137680,"High collateral strength, low industry risk",True
+D-5469,V-1054,CU-7469,Manufacturing,packaging line,1292137,660-679,27,32401047,13,54,84,$1 Buyout,36.5,7.64,112337,"New entity, limited operating history",True
+D-5470,V-1006,CU-7470,Specialty Vehicles,utility bucket truck,2211720,680-719,25,1637606,52,24,72,Working Capital,13.5,9.32,177629,"New entity, limited operating history",True
+D-5471,V-1092,CU-7471,Material Handling,reach truck,904122,660-679,41,1556319,27,75,84,Working Capital,42.8,7.29,55507,"High collateral strength, low industry risk",True
+D-5472,V-1054,CU-7472,Manufacturing,industrial press,1853340,720-759,32,5426486,21,30,24,Working Capital,26.8,8.52,191048,"Moderate leverage, adequate cash flow",True
+D-5473,V-1094,CU-7473,Transportation,semi-tractor,1442064,620-659,9,22292521,30,84,72,$1 Buyout,34.3,7.08,156769,"High collateral strength, low industry risk",True
+D-5474,V-1069,CU-7474,Manufacturing,packaging line,211895,720-759,29,27541765,59,88,84,FMV Lease,50.1,7.54,15363,"New entity, limited operating history",False
+D-5475,V-1004,CU-7475,Transportation,semi-tractor,1970869,620-659,6,23855829,39,41,24,$1 Buyout,15.5,8.55,156567,"Stable revenue history, low volatility",True
+D-5476,V-1059,CU-7476,Specialty Vehicles,custom trailer,2175378,620-659,43,27677454,34,23,72,FMV Lease,14.2,8.99,133634,Seasonal revenue pattern noted,True
+D-5477,V-1082,CU-7477,Medical Equipment,mobile diagnostic unit,882934,720-759,43,25896846,30,53,60,FMV Lease,40.4,8.01,89044,"New entity, limited operating history",True
+D-5478,V-1029,CU-7478,Medical Equipment,mobile diagnostic unit,981782,720-759,40,38650130,46,30,72,Working Capital,30.5,9.02,72401,"Stable revenue history, low volatility",True
+D-5479,V-1064,CU-7479,Manufacturing,CNC machine,150284,760+,14,32348655,35,57,60,$1 Buyout,47.9,7.99,6072,"Strong collateral, moderate cyclicality",False
+D-5480,V-1063,CU-7480,Construction,excavator,2383072,620-659,26,29490919,38,75,36,FMV Lease,24.3,7.51,196537,"High collateral strength, low industry risk",True
+D-5481,V-1048,CU-7481,Specialty Vehicles,custom trailer,1928679,720-759,37,11297200,16,33,84,Working Capital,27.8,8.33,198859,Seasonal revenue pattern noted,True
+D-5482,V-1093,CU-7482,Material Handling,forklift,756066,620-659,24,49420673,51,31,84,FMV Lease,27.0,9.09,80579,"New entity, limited operating history",True
+D-5483,V-1043,CU-7483,Transportation,delivery van fleet,886043,680-719,17,56716310,14,29,48,FMV Lease,34.7,8.41,65525,"Moderate leverage, adequate cash flow",True
+D-5484,V-1013,CU-7484,Transportation,refrigerated trailer,100633,680-719,12,1148517,26,77,36,$1 Buyout,50.6,7.21,10250,"New entity, limited operating history",False
+D-5485,V-1065,CU-7485,Medical Equipment,surgical equipment,2499654,660-679,34,32379919,29,45,72,Loan,19.0,8.23,183391,"Strong collateral, moderate cyclicality",True
+D-5486,V-1003,CU-7486,Warehouse Automation,automated guided vehicle,1445381,760+,26,12924826,67,77,72,$1 Buyout,35.4,8.03,119468,"New entity, limited operating history",True
+D-5487,V-1084,CU-7487,Manufacturing,CNC machine,527136,620-659,21,6062460,17,35,84,FMV Lease,37.1,8.29,36747,"Strong collateral, moderate cyclicality",True
+D-5488,V-1075,CU-7488,Manufacturing,industrial press,479013,720-759,8,36082864,79,84,84,$1 Buyout,38.8,8.06,41788,"Strong collateral, moderate cyclicality",True
+D-5489,V-1088,CU-7489,Transportation,delivery van fleet,1093859,620-659,4,21657827,26,91,48,$1 Buyout,38.8,6.79,95292,"Moderate leverage, adequate cash flow",True
+D-5490,V-1016,CU-7490,Manufacturing,CNC machine,135193,720-759,29,22354629,45,58,60,Loan,46.1,8.16,7453,"Stable revenue history, low volatility",False
+D-5491,V-1042,CU-7491,Material Handling,reach truck,1513899,720-759,24,43950485,70,28,84,$1 Buyout,19.9,9.56,103806,"Stable revenue history, low volatility",True
+D-5492,V-1058,CU-7492,Municipal Equipment,waste collection truck,110466,680-719,42,507870,25,34,84,Working Capital,42.4,8.48,8599,"New entity, limited operating history",False
+D-5493,V-1018,CU-7493,Transportation,semi-tractor,2037717,660-679,21,23422204,49,57,48,$1 Buyout,22.6,8.27,130341,"New entity, limited operating history",True
+D-5494,V-1091,CU-7494,Manufacturing,industrial press,1264691,660-679,25,46198392,32,81,84,FMV Lease,39.7,7.21,39918,"Strong collateral, moderate cyclicality",True
+D-5495,V-1013,CU-7495,Transportation,delivery van fleet,2368450,620-659,44,45805146,18,90,72,FMV Lease,32.2,6.66,166223,"High collateral strength, low industry risk",True
+D-5496,V-1067,CU-7496,Medical Equipment,surgical equipment,74765,620-659,33,11537054,43,61,60,Loan,42.9,8.03,8011,"Moderate leverage, adequate cash flow",False
+D-5497,V-1085,CU-7497,Specialty Vehicles,utility bucket truck,1559473,620-659,27,32847164,14,74,60,$1 Buyout,37.1,7.06,110720,Seasonal revenue pattern noted,True
+D-5498,V-1047,CU-7498,Municipal Equipment,street sweeper,916221,720-759,1,3831950,36,56,84,FMV Lease,33.9,8.04,41363,"Stable revenue history, low volatility",True
+D-5499,V-1058,CU-7499,Municipal Equipment,street sweeper,1931650,720-759,17,10590153,18,26,36,$1 Buyout,24.7,8.58,64987,"New entity, limited operating history",True
+D-5500,V-1074,CU-7500,Municipal Equipment,snow plow truck,1276148,760+,37,8017176,30,93,60,$1 Buyout,48.5,6.81,137939,"New entity, limited operating history",True

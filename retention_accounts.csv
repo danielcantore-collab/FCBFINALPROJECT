@@ -1,0 +1,301 @@
+customer_id,customer_name,current_product,original_vendor_id,industry,original_deal_date,months_since_funding,payment_behavior_score,remaining_balance,equipment_lifecycle_months,estimated_replacement_window_days,working_capital_fit_score,churn_risk_score,next_need_prediction,recommended_offer,next_best_action
+CU-7362,Timberline Enterprises,$1 Buyout,V-1025,Transportation,2025-03-08,16,43,1623611,60,1143,28,3,Seasonal equipment add-on,Working capital line increase,Send renewal offer email
+CU-7074,Prairie Group,Working Capital,V-1066,Manufacturing,2025-07-06,12,57,690722,72,1907,44,60,Vehicle refresh,Repeat equipment lease renewal,Relationship manager call within 14 days
+CU-7375,Prairie Industries,Equipment Loan,V-1014,Transportation,2025-11-03,8,57,1376290,48,983,86,5,Vehicle refresh,Equipment refresh loan,Flag for proactive outreach
+CU-7156,Riverside Industries,Working Capital,V-1048,Specialty Vehicles,2023-11-14,32,61,164232,36,76,20,68,Warehouse automation upgrade,Working capital + trailer financing,Schedule equipment lifecycle review
+CU-7105,Harborview Industries,Working Capital,V-1084,Manufacturing,2024-12-08,19,89,734731,36,371,32,55,Second location equipment,Working capital + trailer financing,Relationship manager call within 14 days
+CU-7395,Prairie Logistics,Working Capital,V-1077,Material Handling,2022-08-21,47,61,537220,72,614,87,58,Fleet replacement cycle,Working capital line increase,Flag for proactive outreach
+CU-7378,Lakeside Enterprises,Equipment Loan,V-1014,Transportation,2025-03-08,16,63,48366,84,1941,64,69,Warehouse automation upgrade,Equipment refresh loan,Schedule equipment lifecycle review
+CU-7125,Riverside Services,Working Capital,V-1006,Specialty Vehicles,2022-12-19,43,43,113497,36,29,44,63,Trailer expansion,Working capital line increase,Relationship manager call within 14 days
+CU-7069,Lakeside Partners,Working Capital,V-1030,Material Handling,2024-10-09,21,87,1440249,72,1226,42,48,Vehicle refresh,Working capital line increase,Send renewal offer email
+CU-7451,Lakeside Industries,Working Capital,V-1094,Transportation,2023-07-17,36,64,758209,60,481,24,66,Vehicle refresh,Working capital + trailer financing,Send renewal offer email
+CU-7010,Coastal Logistics,$1 Buyout,V-1044,Municipal Equipment,2024-06-11,25,92,696920,84,1683,63,10,Second location equipment,Repeat equipment lease renewal,Flag for proactive outreach
+CU-7195,Timberline Partners,$1 Buyout,V-1077,Material Handling,2024-03-13,28,93,1073934,60,590,44,50,Trailer expansion,Equipment refresh loan,Send renewal offer email
+CU-7407,Harborview Industries,Working Capital,V-1046,Construction,2024-11-08,20,81,736187,36,364,81,17,Trailer expansion,Equipment refresh loan,Relationship manager call within 14 days
+CU-7085,Coastal Group,Working Capital,V-1072,Manufacturing,2023-06-17,37,48,435314,48,326,61,31,Vehicle refresh,Working capital line increase,Schedule equipment lifecycle review
+CU-7372,Prairie Industries,$1 Buyout,V-1040,Material Handling,2025-10-04,9,85,620457,84,1857,47,45,Vehicle refresh,Equipment refresh loan,Relationship manager call within 14 days
+CU-7389,Harborview Group,Working Capital,V-1079,Construction,2022-10-20,45,71,706494,72,675,39,67,Warehouse automation upgrade,Repeat equipment lease renewal,Send renewal offer email
+CU-7496,Coastal Services,FMV Lease,V-1067,Medical Equipment,2023-10-15,33,90,45393,84,1263,21,58,Seasonal equipment add-on,Working capital line increase,Send renewal offer email
+CU-7031,Seacoast Group,$1 Buyout,V-1018,Transportation,2024-12-08,19,64,934887,36,414,36,19,Fleet replacement cycle,Equipment refresh loan,Schedule equipment lifecycle review
+CU-7317,Riverside Industries,Equipment Loan,V-1088,Transportation,2025-11-03,8,49,238640,84,2026,59,40,Second location equipment,Repeat equipment lease renewal,Schedule equipment lifecycle review
+CU-7409,Harborview Partners,FMV Lease,V-1013,Transportation,2025-08-05,11,79,1532325,72,1439,52,55,Fleet replacement cycle,Working capital + trailer financing,Relationship manager call within 14 days
+CU-7491,Harborview Group,$1 Buyout,V-1042,Material Handling,2026-02-01,5,89,1356201,48,1122,77,32,Vehicle refresh,Equipment refresh loan,Relationship manager call within 14 days
+CU-7492,Highland Services,Equipment Loan,V-1058,Municipal Equipment,2024-11-08,20,46,79781,72,1242,39,43,Seasonal equipment add-on,Working capital line increase,Flag for proactive outreach
+CU-7281,Seacoast Services,FMV Lease,V-1021,Manufacturing,2025-01-07,18,88,316726,60,907,49,52,Trailer expansion,Working capital + trailer financing,Send renewal offer email
+CU-7357,Harborview Logistics,$1 Buyout,V-1060,Transportation,2024-06-11,25,93,411562,72,1421,79,42,Vehicle refresh,Working capital line increase,Relationship manager call within 14 days
+CU-7077,Riverside Services,Equipment Loan,V-1022,Manufacturing,2023-04-18,39,55,377680,48,277,87,59,Vehicle refresh,Working capital line increase,Relationship manager call within 14 days
+CU-7462,Timberline Partners,FMV Lease,V-1065,Medical Equipment,2026-03-03,4,60,384952,48,1165,90,20,Second location equipment,Working capital line increase,Send renewal offer email
+CU-7498,Cornerstone Logistics,Working Capital,V-1047,Municipal Equipment,2023-08-16,35,97,91622,36,23,71,6,Trailer expansion,Working capital line increase,Flag for proactive outreach
+CU-7212,Harborview Logistics,Working Capital,V-1037,Transportation,2023-10-15,33,91,235018,84,1071,35,50,Fleet replacement cycle,Equipment refresh loan,Send renewal offer email
+CU-7102,Prairie Industries,Working Capital,V-1057,Material Handling,2025-06-06,13,96,512776,60,1113,71,59,Fleet replacement cycle,Equipment refresh loan,Schedule equipment lifecycle review
+CU-7335,Lakeside Enterprises,Working Capital,V-1071,Manufacturing,2024-06-11,25,77,28229,84,1427,75,19,Trailer expansion,Equipment refresh loan,Relationship manager call within 14 days
+CU-7476,Coastal Partners,$1 Buyout,V-1059,Specialty Vehicles,2025-08-05,11,60,1676853,48,1112,56,17,Seasonal equipment add-on,Working capital line increase,Send renewal offer email
+CU-7337,Seacoast Partners,$1 Buyout,V-1043,Transportation,2022-10-20,45,74,533056,84,779,72,19,Warehouse automation upgrade,Equipment refresh loan,Relationship manager call within 14 days
+CU-7441,Riverside Group,FMV Lease,V-1008,Manufacturing,2023-11-14,32,66,1058765,60,912,68,41,Fleet replacement cycle,Working capital line increase,Flag for proactive outreach
+CU-7174,Coastal Services,$1 Buyout,V-1062,Material Handling,2025-07-06,12,87,1038409,84,1454,33,67,Second location equipment,Working capital + trailer financing,Send renewal offer email
+CU-7003,Timberline Group,Working Capital,V-1080,Medical Equipment,2024-01-13,30,55,496362,72,968,73,52,Vehicle refresh,Equipment refresh loan,Send renewal offer email
+CU-7334,Ridgeline Services,Equipment Loan,V-1060,Transportation,2026-01-02,6,56,363352,60,1058,58,22,Trailer expansion,Working capital line increase,Send renewal offer email
+CU-7410,Timberline Group,FMV Lease,V-1017,Warehouse Automation,2023-03-19,40,68,445325,60,534,39,56,Fleet replacement cycle,Working capital line increase,Flag for proactive outreach
+CU-7071,Prairie Partners,FMV Lease,V-1041,Construction,2023-07-17,36,47,905178,72,669,57,53,Fleet replacement cycle,Working capital + trailer financing,Flag for proactive outreach
+CU-7210,Highland Logistics,FMV Lease,V-1089,Transportation,2024-02-12,29,41,134074,36,198,23,20,Warehouse automation upgrade,Repeat equipment lease renewal,Relationship manager call within 14 days
+CU-7064,Coastal Logistics,FMV Lease,V-1008,Manufacturing,2023-11-14,32,95,212995,36,130,40,4,Seasonal equipment add-on,Working capital line increase,Relationship manager call within 14 days
+CU-7385,Seacoast Industries,FMV Lease,V-1012,Material Handling,2024-12-08,19,52,60394,36,381,72,47,Vehicle refresh,Equipment refresh loan,Relationship manager call within 14 days
+CU-7094,Timberline Enterprises,FMV Lease,V-1083,Manufacturing,2025-10-04,9,74,1261060,84,2087,25,67,Second location equipment,Equipment refresh loan,Schedule equipment lifecycle review
+CU-7486,Riverside Partners,Equipment Loan,V-1003,Warehouse Automation,2022-10-20,45,96,542017,72,754,34,44,Warehouse automation upgrade,Working capital + trailer financing,Send renewal offer email
+CU-7186,Lakeside Partners,Working Capital,V-1004,Transportation,2022-08-21,47,91,69325,36,24,87,68,Warehouse automation upgrade,Working capital + trailer financing,Flag for proactive outreach
+CU-7034,Seacoast Enterprises,Equipment Loan,V-1036,Specialty Vehicles,2024-09-09,22,63,601820,84,1722,81,41,Fleet replacement cycle,Equipment refresh loan,Relationship manager call within 14 days
+CU-7078,Seacoast Partners,Equipment Loan,V-1036,Specialty Vehicles,2024-09-09,22,57,532184,48,738,61,7,Fleet replacement cycle,Working capital line increase,Relationship manager call within 14 days
+CU-7001,Coastal Services,Equipment Loan,V-1074,Municipal Equipment,2025-07-06,12,52,171320,48,771,66,14,Seasonal equipment add-on,Working capital + trailer financing,Schedule equipment lifecycle review
+CU-7012,Cornerstone Enterprises,$1 Buyout,V-1092,Material Handling,2024-02-12,29,64,91974,36,223,41,63,Seasonal equipment add-on,Working capital line increase,Send renewal offer email
+CU-7416,Harborview Logistics,FMV Lease,V-1060,Transportation,2026-02-01,5,79,1598387,84,2414,46,20,Vehicle refresh,Working capital line increase,Relationship manager call within 14 days
+CU-7023,Prairie Industries,Working Capital,V-1057,Material Handling,2025-05-07,14,49,1378143,48,974,81,37,Seasonal equipment add-on,Working capital + trailer financing,Send renewal offer email
+CU-7073,Prairie Enterprises,Working Capital,V-1014,Transportation,2023-12-14,31,70,175069,36,101,21,55,Vehicle refresh,Working capital line increase,Flag for proactive outreach
+CU-7183,Harborview Industries,Working Capital,V-1059,Specialty Vehicles,2022-12-19,43,92,143755,48,119,89,68,Seasonal equipment add-on,Working capital + trailer financing,Flag for proactive outreach
+CU-7132,Cornerstone Logistics,FMV Lease,V-1039,Construction,2022-10-20,45,90,554321,84,1091,62,66,Vehicle refresh,Working capital line increase,Relationship manager call within 14 days
+CU-7411,Lakeside Logistics,Working Capital,V-1063,Construction,2025-01-07,18,53,1314895,48,755,91,40,Vehicle refresh,Equipment refresh loan,Send renewal offer email
+CU-7194,Lakeside Industries,FMV Lease,V-1086,Medical Equipment,2023-06-17,37,72,148206,36,28,81,59,Vehicle refresh,Working capital line increase,Schedule equipment lifecycle review
+CU-7056,Timberline Group,FMV Lease,V-1005,Transportation,2023-10-15,33,54,92043,36,54,77,50,Warehouse automation upgrade,Working capital line increase,Schedule equipment lifecycle review
+CU-7149,Coastal Services,Working Capital,V-1072,Manufacturing,2025-05-07,14,64,1523693,36,708,38,35,Seasonal equipment add-on,Equipment refresh loan,Flag for proactive outreach
+CU-7019,Ridgeline Partners,Working Capital,V-1023,Material Handling,2024-02-12,29,73,466483,36,164,43,3,Seasonal equipment add-on,Equipment refresh loan,Relationship manager call within 14 days
+CU-7205,Highland Services,FMV Lease,V-1023,Material Handling,2026-01-02,6,50,1133107,60,1650,50,59,Vehicle refresh,Repeat equipment lease renewal,Relationship manager call within 14 days
+CU-7079,Riverside Enterprises,Working Capital,V-1009,Specialty Vehicles,2023-08-16,35,80,110756,48,341,49,53,Seasonal equipment add-on,Working capital line increase,Flag for proactive outreach
+CU-7495,Seacoast Industries,Equipment Loan,V-1013,Transportation,2024-02-12,29,57,1550770,84,1466,73,62,Fleet replacement cycle,Working capital + trailer financing,Schedule equipment lifecycle review
+CU-7263,Riverside Group,Working Capital,V-1067,Medical Equipment,2023-06-17,37,47,199868,60,468,50,11,Trailer expansion,Equipment refresh loan,Relationship manager call within 14 days
+CU-7324,Highland Group,$1 Buyout,V-1097,Transportation,2025-06-06,13,98,215747,60,1162,56,3,Vehicle refresh,Working capital line increase,Flag for proactive outreach
+CU-7484,Prairie Enterprises,Working Capital,V-1013,Transportation,2025-07-06,12,74,83860,72,1149,29,57,Fleet replacement cycle,Working capital + trailer financing,Schedule equipment lifecycle review
+CU-7080,Harborview Logistics,Equipment Loan,V-1026,Transportation,2025-12-03,7,43,476897,60,1223,39,69,Vehicle refresh,Equipment refresh loan,Relationship manager call within 14 days
+CU-7040,Harborview Logistics,$1 Buyout,V-1050,Manufacturing,2024-05-12,26,51,561527,48,703,33,53,Fleet replacement cycle,Working capital line increase,Send renewal offer email
+CU-7452,Prairie Group,Working Capital,V-1050,Manufacturing,2025-05-07,14,75,1035976,36,673,65,22,Vehicle refresh,Working capital + trailer financing,Schedule equipment lifecycle review
+CU-7047,Riverside Services,FMV Lease,V-1057,Material Handling,2025-11-03,8,59,1486577,72,1711,49,51,Vehicle refresh,Working capital line increase,Flag for proactive outreach
+CU-7239,Cornerstone Industries,Working Capital,V-1098,Medical Equipment,2025-08-05,11,61,643568,72,1961,51,49,Second location equipment,Repeat equipment lease renewal,Schedule equipment lifecycle review
+CU-7392,Highland Logistics,Equipment Loan,V-1093,Material Handling,2022-12-19,43,55,223238,36,30,51,40,Second location equipment,Repeat equipment lease renewal,Send renewal offer email
+CU-7353,Prairie Industries,Working Capital,V-1053,Warehouse Automation,2025-04-07,15,56,623956,48,722,45,43,Fleet replacement cycle,Repeat equipment lease renewal,Relationship manager call within 14 days
+CU-7342,Seacoast Group,$1 Buyout,V-1053,Warehouse Automation,2023-03-19,40,70,822496,84,1130,63,62,Fleet replacement cycle,Repeat equipment lease renewal,Send renewal offer email
+CU-7278,Lakeside Group,FMV Lease,V-1063,Construction,2025-07-06,12,60,1601592,84,1556,49,40,Fleet replacement cycle,Repeat equipment lease renewal,Send renewal offer email
+CU-7291,Prairie Partners,$1 Buyout,V-1060,Transportation,2023-10-15,33,51,585781,72,1273,49,67,Fleet replacement cycle,Working capital line increase,Relationship manager call within 14 days
+CU-7318,Cornerstone Services,Working Capital,V-1085,Specialty Vehicles,2026-01-02,6,76,1162431,60,1695,62,39,Fleet replacement cycle,Repeat equipment lease renewal,Flag for proactive outreach
+CU-7305,Seacoast Services,$1 Buyout,V-1062,Material Handling,2024-06-11,25,94,802636,48,551,48,30,Second location equipment,Repeat equipment lease renewal,Relationship manager call within 14 days
+CU-7269,Coastal Industries,Working Capital,V-1056,Municipal Equipment,2023-02-17,41,94,786812,72,610,87,37,Fleet replacement cycle,Equipment refresh loan,Send renewal offer email
+CU-7070,Seacoast Enterprises,FMV Lease,V-1089,Transportation,2025-07-06,12,55,611973,48,1177,64,23,Seasonal equipment add-on,Equipment refresh loan,Schedule equipment lifecycle review
+CU-7456,Highland Industries,Equipment Loan,V-1098,Medical Equipment,2023-12-14,31,65,591098,48,551,92,47,Fleet replacement cycle,Working capital + trailer financing,Relationship manager call within 14 days
+CU-7466,Ridgeline Services,FMV Lease,V-1080,Medical Equipment,2023-02-17,41,87,165332,36,24,43,55,Trailer expansion,Repeat equipment lease renewal,Relationship manager call within 14 days
+CU-7155,Lakeside Group,$1 Buyout,V-1052,Manufacturing,2025-10-04,9,49,993771,48,1110,91,46,Fleet replacement cycle,Working capital line increase,Flag for proactive outreach
+CU-7083,Highland Partners,FMV Lease,V-1063,Construction,2024-01-13,30,94,876356,84,1061,59,47,Vehicle refresh,Working capital + trailer financing,Relationship manager call within 14 days
+CU-7478,Coastal Logistics,FMV Lease,V-1029,Medical Equipment,2022-08-21,47,95,432451,84,868,32,13,Second location equipment,Working capital + trailer financing,Relationship manager call within 14 days
+CU-7173,Lakeside Industries,Working Capital,V-1093,Material Handling,2024-11-08,20,89,816604,36,463,71,16,Warehouse automation upgrade,Working capital + trailer financing,Schedule equipment lifecycle review
+CU-7322,Riverside Industries,$1 Buyout,V-1052,Manufacturing,2024-03-13,28,44,1295962,72,1034,82,65,Vehicle refresh,Working capital line increase,Flag for proactive outreach
+CU-7091,Coastal Partners,$1 Buyout,V-1043,Transportation,2025-08-05,11,68,1091809,72,1417,31,68,Vehicle refresh,Equipment refresh loan,Schedule equipment lifecycle review
+CU-7181,Seacoast Industries,FMV Lease,V-1022,Manufacturing,2024-09-09,22,94,454288,48,759,44,34,Second location equipment,Working capital + trailer financing,Schedule equipment lifecycle review
+CU-7415,Lakeside Enterprises,$1 Buyout,V-1060,Transportation,2025-12-03,7,93,996906,72,1561,46,19,Vehicle refresh,Repeat equipment lease renewal,Relationship manager call within 14 days
+CU-7313,Riverside Logistics,Equipment Loan,V-1078,Manufacturing,2026-04-02,3,64,1617222,60,1614,70,21,Second location equipment,Repeat equipment lease renewal,Schedule equipment lifecycle review
+CU-7279,Cornerstone Services,$1 Buyout,V-1032,Manufacturing,2024-11-08,20,84,55974,84,1597,28,49,Warehouse automation upgrade,Equipment refresh loan,Relationship manager call within 14 days
+CU-7382,Ridgeline Industries,FMV Lease,V-1070,Warehouse Automation,2022-12-19,43,41,575745,84,932,43,16,Vehicle refresh,Working capital + trailer financing,Flag for proactive outreach
+CU-7473,Harborview Services,Working Capital,V-1094,Transportation,2025-03-08,16,72,1121605,72,1038,24,65,Seasonal equipment add-on,Working capital + trailer financing,Flag for proactive outreach
+CU-7363,Riverside Logistics,$1 Buyout,V-1017,Warehouse Automation,2024-03-13,28,68,709725,72,1320,34,45,Warehouse automation upgrade,Working capital + trailer financing,Relationship manager call within 14 days
+CU-7325,Highland Group,$1 Buyout,V-1054,Manufacturing,2023-10-15,33,63,11936,48,294,75,13,Second location equipment,Working capital line increase,Flag for proactive outreach
+CU-7432,Seacoast Logistics,$1 Buyout,V-1081,Warehouse Automation,2023-03-19,40,76,411423,48,205,30,4,Vehicle refresh,Equipment refresh loan,Flag for proactive outreach
+CU-7348,Lakeside Services,Working Capital,V-1011,Material Handling,2023-04-18,39,86,737163,72,854,70,10,Trailer expansion,Working capital + trailer financing,Flag for proactive outreach
+CU-7087,Highland Logistics,FMV Lease,V-1011,Material Handling,2022-12-19,43,62,234165,36,25,61,68,Seasonal equipment add-on,Working capital line increase,Send renewal offer email
+CU-7076,Harborview Industries,$1 Buyout,V-1065,Medical Equipment,2025-11-03,8,52,405477,48,1049,50,45,Fleet replacement cycle,Working capital line increase,Relationship manager call within 14 days
+CU-7439,Highland Group,$1 Buyout,V-1025,Transportation,2024-10-09,21,69,1784085,84,1533,62,10,Fleet replacement cycle,Equipment refresh loan,Send renewal offer email
+CU-7016,Ridgeline Services,FMV Lease,V-1010,Specialty Vehicles,2022-09-20,46,73,226841,48,48,70,32,Trailer expansion,Working capital line increase,Send renewal offer email
+CU-7250,Harborview Industries,$1 Buyout,V-1024,Specialty Vehicles,2024-04-12,27,84,500904,36,235,93,56,Fleet replacement cycle,Working capital line increase,Schedule equipment lifecycle review
+CU-7434,Riverside Partners,$1 Buyout,V-1027,Warehouse Automation,2023-03-19,40,51,1014071,72,972,73,61,Vehicle refresh,Working capital line increase,Relationship manager call within 14 days
+CU-7020,Riverside Enterprises,Equipment Loan,V-1029,Medical Equipment,2023-12-14,31,45,313750,60,650,82,66,Second location equipment,Working capital + trailer financing,Relationship manager call within 14 days
+CU-7323,Highland Industries,Working Capital,V-1003,Warehouse Automation,2025-04-07,15,97,209329,36,584,45,39,Warehouse automation upgrade,Working capital + trailer financing,Schedule equipment lifecycle review
+CU-7333,Highland Partners,$1 Buyout,V-1097,Transportation,2024-02-12,29,41,1487123,84,996,86,46,Seasonal equipment add-on,Equipment refresh loan,Send renewal offer email
+CU-7057,Riverside Services,FMV Lease,V-1064,Manufacturing,2023-05-18,38,85,37473,60,452,43,24,Vehicle refresh,Repeat equipment lease renewal,Flag for proactive outreach
+CU-7302,Ridgeline Logistics,Working Capital,V-1078,Manufacturing,2024-09-09,22,46,601212,36,394,79,66,Trailer expansion,Equipment refresh loan,Flag for proactive outreach
+CU-7230,Seacoast Logistics,Working Capital,V-1023,Material Handling,2025-08-05,11,92,1697953,60,1581,69,39,Second location equipment,Working capital line increase,Schedule equipment lifecycle review
+CU-7332,Prairie Industries,Working Capital,V-1034,Transportation,2023-03-19,40,69,743435,72,889,49,36,Second location equipment,Equipment refresh loan,Send renewal offer email
+CU-7133,Harborview Services,FMV Lease,V-1048,Specialty Vehicles,2023-04-18,39,56,781320,84,827,37,56,Trailer expansion,Equipment refresh loan,Flag for proactive outreach
+CU-7138,Prairie Enterprises,$1 Buyout,V-1090,Material Handling,2026-04-02,3,88,505816,84,1669,61,54,Vehicle refresh,Repeat equipment lease renewal,Relationship manager call within 14 days
+CU-7424,Coastal Enterprises,$1 Buyout,V-1041,Construction,2023-05-18,38,94,41838,36,21,50,62,Warehouse automation upgrade,Working capital line increase,Relationship manager call within 14 days
+CU-7336,Coastal Logistics,Working Capital,V-1052,Manufacturing,2022-11-19,44,40,34532,36,26,21,55,Warehouse automation upgrade,Equipment refresh loan,Schedule equipment lifecycle review
+CU-7026,Ridgeline Group,$1 Buyout,V-1007,Municipal Equipment,2025-04-07,15,95,174648,48,712,84,22,Seasonal equipment add-on,Working capital line increase,Send renewal offer email
+CU-7465,Seacoast Logistics,FMV Lease,V-1055,Medical Equipment,2024-11-08,20,94,140672,84,1691,32,39,Warehouse automation upgrade,Working capital + trailer financing,Send renewal offer email
+CU-7282,Harborview Enterprises,$1 Buyout,V-1006,Specialty Vehicles,2022-09-20,46,89,534189,60,280,81,49,Seasonal equipment add-on,Equipment refresh loan,Schedule equipment lifecycle review
+CU-7248,Highland Logistics,Equipment Loan,V-1025,Transportation,2026-03-03,4,95,2273555,72,1424,75,18,Vehicle refresh,Working capital line increase,Relationship manager call within 14 days
+CU-7238,Lakeside Industries,$1 Buyout,V-1070,Warehouse Automation,2025-05-07,14,58,475127,36,398,93,25,Vehicle refresh,Working capital line increase,Flag for proactive outreach
+CU-7118,Ridgeline Partners,Equipment Loan,V-1056,Municipal Equipment,2023-07-17,36,75,567757,60,670,68,56,Seasonal equipment add-on,Repeat equipment lease renewal,Relationship manager call within 14 days
+CU-7043,Coastal Enterprises,Working Capital,V-1098,Medical Equipment,2023-10-15,33,91,1076820,84,1147,42,19,Fleet replacement cycle,Working capital + trailer financing,Schedule equipment lifecycle review
+CU-7221,Timberline Industries,$1 Buyout,V-1022,Manufacturing,2024-12-08,19,66,25937,60,1290,72,56,Vehicle refresh,Repeat equipment lease renewal,Flag for proactive outreach
+CU-7177,Riverside Logistics,Equipment Loan,V-1065,Medical Equipment,2024-10-09,21,41,401650,60,1008,39,44,Second location equipment,Working capital line increase,Relationship manager call within 14 days
+CU-7321,Cornerstone Services,$1 Buyout,V-1072,Manufacturing,2024-04-12,27,90,542002,48,378,47,12,Second location equipment,Repeat equipment lease renewal,Schedule equipment lifecycle review
+CU-7154,Seacoast Enterprises,$1 Buyout,V-1073,Medical Equipment,2024-05-12,26,66,1180544,60,1056,25,54,Seasonal equipment add-on,Working capital line increase,Schedule equipment lifecycle review
+CU-7232,Harborview Industries,$1 Buyout,V-1093,Material Handling,2024-10-09,21,42,838299,60,1015,42,69,Second location equipment,Repeat equipment lease renewal,Relationship manager call within 14 days
+CU-7228,Cornerstone Enterprises,Equipment Loan,V-1060,Transportation,2023-07-17,36,49,39223,72,735,74,46,Warehouse automation upgrade,Working capital + trailer financing,Flag for proactive outreach
+CU-7418,Lakeside Industries,Equipment Loan,V-1028,Manufacturing,2024-03-13,28,50,592532,72,1244,74,65,Fleet replacement cycle,Working capital line increase,Schedule equipment lifecycle review
+CU-7204,Seacoast Group,$1 Buyout,V-1073,Medical Equipment,2025-01-07,18,93,863556,84,1487,50,60,Fleet replacement cycle,Working capital line increase,Send renewal offer email
+CU-7127,Seacoast Industries,Equipment Loan,V-1060,Transportation,2023-12-14,31,68,216689,36,98,39,29,Trailer expansion,Working capital + trailer financing,Send renewal offer email
+CU-7330,Seacoast Logistics,Equipment Loan,V-1025,Transportation,2022-08-21,47,58,193539,48,22,48,48,Second location equipment,Equipment refresh loan,Relationship manager call within 14 days
+CU-7032,Timberline Group,Equipment Loan,V-1084,Manufacturing,2025-02-06,17,97,1552601,72,1772,28,26,Fleet replacement cycle,Working capital line increase,Send renewal offer email
+CU-7114,Harborview Enterprises,Equipment Loan,V-1091,Manufacturing,2024-03-13,28,56,240934,84,1236,94,64,Second location equipment,Working capital line increase,Send renewal offer email
+CU-7471,Prairie Enterprises,FMV Lease,V-1092,Material Handling,2023-10-15,33,92,406854,60,727,25,26,Fleet replacement cycle,Equipment refresh loan,Relationship manager call within 14 days
+CU-7272,Coastal Services,$1 Buyout,V-1066,Manufacturing,2023-08-16,35,85,107592,36,28,72,12,Warehouse automation upgrade,Repeat equipment lease renewal,Send renewal offer email
+CU-7141,Seacoast Partners,Working Capital,V-1061,Municipal Equipment,2025-05-07,14,86,377914,84,1393,39,5,Warehouse automation upgrade,Working capital line increase,Send renewal offer email
+CU-7058,Seacoast Industries,Equipment Loan,V-1079,Construction,2026-04-02,3,68,30367,72,2062,31,27,Fleet replacement cycle,Working capital + trailer financing,Send renewal offer email
+CU-7193,Ridgeline Logistics,$1 Buyout,V-1051,Manufacturing,2024-04-12,27,60,188510,48,444,55,31,Trailer expansion,Working capital line increase,Relationship manager call within 14 days
+CU-7025,Coastal Partners,Equipment Loan,V-1034,Transportation,2025-01-07,18,86,142146,72,1078,73,3,Second location equipment,Working capital + trailer financing,Schedule equipment lifecycle review
+CU-7018,Cornerstone Partners,$1 Buyout,V-1018,Transportation,2024-05-12,26,87,669995,36,185,56,51,Warehouse automation upgrade,Equipment refresh loan,Flag for proactive outreach
+CU-7266,Timberline Industries,FMV Lease,V-1026,Transportation,2022-08-21,47,61,627820,72,497,36,38,Seasonal equipment add-on,Equipment refresh loan,Flag for proactive outreach
+CU-7067,Harborview Logistics,$1 Buyout,V-1066,Manufacturing,2025-04-07,15,59,956331,72,1485,78,45,Warehouse automation upgrade,Working capital line increase,Relationship manager call within 14 days
+CU-7209,Ridgeline Partners,$1 Buyout,V-1081,Warehouse Automation,2023-08-16,35,80,190420,84,1177,84,55,Warehouse automation upgrade,Working capital line increase,Send renewal offer email
+CU-7480,Harborview Logistics,Equipment Loan,V-1063,Construction,2023-05-18,38,48,873793,60,669,37,21,Second location equipment,Working capital + trailer financing,Relationship manager call within 14 days
+CU-7095,Lakeside Logistics,Working Capital,V-1008,Manufacturing,2024-02-12,29,79,89025,36,154,49,31,Vehicle refresh,Repeat equipment lease renewal,Relationship manager call within 14 days
+CU-7254,Seacoast Partners,Equipment Loan,V-1074,Municipal Equipment,2026-01-02,6,97,1958933,60,1055,70,53,Fleet replacement cycle,Working capital line increase,Send renewal offer email
+CU-7267,Highland Logistics,FMV Lease,V-1067,Medical Equipment,2023-05-18,38,75,101883,48,215,31,67,Second location equipment,Working capital line increase,Relationship manager call within 14 days
+CU-7024,Cornerstone Enterprises,Equipment Loan,V-1074,Municipal Equipment,2024-01-13,30,59,668856,48,502,81,62,Fleet replacement cycle,Working capital line increase,Schedule equipment lifecycle review
+CU-7223,Ridgeline Logistics,Equipment Loan,V-1032,Manufacturing,2024-03-13,28,75,172561,48,503,30,30,Vehicle refresh,Equipment refresh loan,Schedule equipment lifecycle review
+CU-7262,Cornerstone Enterprises,Working Capital,V-1028,Manufacturing,2025-07-06,12,72,572742,36,713,21,55,Vehicle refresh,Repeat equipment lease renewal,Flag for proactive outreach
+CU-7427,Ridgeline Industries,Working Capital,V-1009,Specialty Vehicles,2022-08-21,47,95,82202,48,32,43,60,Fleet replacement cycle,Repeat equipment lease renewal,Schedule equipment lifecycle review
+CU-7006,Ridgeline Enterprises,Equipment Loan,V-1075,Manufacturing,2024-11-08,20,77,1159262,84,1536,75,61,Seasonal equipment add-on,Working capital line increase,Flag for proactive outreach
+CU-7117,Riverside Enterprises,FMV Lease,V-1031,Material Handling,2025-08-05,11,72,400384,72,1156,26,41,Second location equipment,Working capital + trailer financing,Schedule equipment lifecycle review
+CU-7046,Timberline Logistics,Working Capital,V-1033,Construction,2023-08-16,35,80,49680,72,762,33,12,Warehouse automation upgrade,Equipment refresh loan,Flag for proactive outreach
+CU-7017,Highland Group,Equipment Loan,V-1031,Material Handling,2024-02-12,29,87,1138286,72,1155,93,29,Fleet replacement cycle,Working capital + trailer financing,Schedule equipment lifecycle review
+CU-7463,Timberline Group,$1 Buyout,V-1062,Material Handling,2024-04-12,27,92,1216338,60,685,91,19,Fleet replacement cycle,Repeat equipment lease renewal,Send renewal offer email
+CU-7358,Ridgeline Services,FMV Lease,V-1057,Material Handling,2023-02-17,41,67,119589,60,361,26,30,Second location equipment,Working capital line increase,Flag for proactive outreach
+CU-7004,Riverside Enterprises,Equipment Loan,V-1060,Transportation,2023-01-18,42,85,196205,60,328,21,23,Seasonal equipment add-on,Working capital line increase,Relationship manager call within 14 days
+CU-7219,Coastal Partners,Equipment Loan,V-1081,Warehouse Automation,2024-06-11,25,77,456507,36,352,21,36,Seasonal equipment add-on,Working capital + trailer financing,Send renewal offer email
+CU-7406,Cornerstone Group,Equipment Loan,V-1037,Transportation,2023-06-17,37,86,311224,60,426,72,53,Second location equipment,Working capital line increase,Relationship manager call within 14 days
+CU-7061,Timberline Group,Working Capital,V-1050,Manufacturing,2025-06-06,13,50,1156863,60,1071,34,63,Seasonal equipment add-on,Equipment refresh loan,Send renewal offer email
+CU-7111,Highland Services,FMV Lease,V-1087,Manufacturing,2025-06-06,13,87,632989,84,1711,53,18,Warehouse automation upgrade,Equipment refresh loan,Schedule equipment lifecycle review
+CU-7319,Harborview Enterprises,$1 Buyout,V-1058,Municipal Equipment,2024-10-09,21,71,1465019,72,1119,36,61,Second location equipment,Equipment refresh loan,Schedule equipment lifecycle review
+CU-7429,Coastal Enterprises,Working Capital,V-1007,Municipal Equipment,2026-04-02,3,65,1567510,72,1598,55,53,Second location equipment,Working capital line increase,Send renewal offer email
+CU-7030,Cornerstone Enterprises,Equipment Loan,V-1082,Medical Equipment,2024-01-13,30,96,1047047,84,1086,80,67,Vehicle refresh,Working capital + trailer financing,Schedule equipment lifecycle review
+CU-7438,Highland Partners,FMV Lease,V-1040,Material Handling,2022-10-20,45,46,63326,60,301,25,54,Seasonal equipment add-on,Repeat equipment lease renewal,Relationship manager call within 14 days
+CU-7472,Harborview Group,Working Capital,V-1054,Manufacturing,2023-08-16,35,57,501946,48,264,57,25,Seasonal equipment add-on,Equipment refresh loan,Schedule equipment lifecycle review
+CU-7027,Riverside Services,FMV Lease,V-1068,Warehouse Automation,2023-10-15,33,40,35890,48,416,66,19,Seasonal equipment add-on,Equipment refresh loan,Schedule equipment lifecycle review
+CU-7008,Lakeside Services,Working Capital,V-1083,Manufacturing,2024-12-08,19,58,704238,36,434,88,38,Vehicle refresh,Equipment refresh loan,Flag for proactive outreach
+CU-7454,Coastal Partners,FMV Lease,V-1059,Specialty Vehicles,2026-02-01,5,44,1601251,84,1775,22,64,Warehouse automation upgrade,Repeat equipment lease renewal,Schedule equipment lifecycle review
+CU-7109,Prairie Enterprises,Working Capital,V-1066,Manufacturing,2024-03-13,28,75,613117,48,607,76,21,Trailer expansion,Working capital + trailer financing,Relationship manager call within 14 days
+CU-7038,Highland Enterprises,Equipment Loan,V-1071,Manufacturing,2023-01-18,42,48,256528,48,124,47,31,Vehicle refresh,Equipment refresh loan,Send renewal offer email
+CU-7158,Prairie Industries,Equipment Loan,V-1052,Manufacturing,2022-09-20,46,54,277539,72,808,56,4,Seasonal equipment add-on,Working capital line increase,Flag for proactive outreach
+CU-7490,Seacoast Enterprises,Equipment Loan,V-1016,Manufacturing,2024-04-12,27,41,33798,36,255,53,48,Fleet replacement cycle,Working capital + trailer financing,Flag for proactive outreach
+CU-7119,Prairie Group,Working Capital,V-1042,Material Handling,2023-02-17,41,81,329202,48,167,81,23,Warehouse automation upgrade,Repeat equipment lease renewal,Send renewal offer email
+CU-7115,Prairie Logistics,FMV Lease,V-1022,Manufacturing,2023-08-16,35,84,234177,60,646,82,4,Second location equipment,Working capital line increase,Flag for proactive outreach
+CU-7176,Highland Enterprises,FMV Lease,V-1008,Manufacturing,2024-11-08,20,57,761307,36,398,87,40,Fleet replacement cycle,Working capital + trailer financing,Flag for proactive outreach
+CU-7374,Harborview Group,Equipment Loan,V-1006,Specialty Vehicles,2025-10-04,9,75,1825296,36,633,43,7,Second location equipment,Equipment refresh loan,Flag for proactive outreach
+CU-7182,Seacoast Services,Working Capital,V-1086,Medical Equipment,2024-11-08,20,94,370818,60,1068,79,59,Warehouse automation upgrade,Working capital line increase,Relationship manager call within 14 days
+CU-7145,Lakeside Partners,FMV Lease,V-1093,Material Handling,2026-03-03,4,90,1225598,84,2441,88,35,Fleet replacement cycle,Equipment refresh loan,Schedule equipment lifecycle review
+CU-7370,Ridgeline Partners,$1 Buyout,V-1085,Specialty Vehicles,2024-12-08,19,60,578145,48,815,36,24,Trailer expansion,Working capital line increase,Relationship manager call within 14 days
+CU-7391,Coastal Services,$1 Buyout,V-1030,Material Handling,2025-11-03,8,80,2205397,72,1937,22,25,Second location equipment,Repeat equipment lease renewal,Relationship manager call within 14 days
+CU-7196,Seacoast Partners,FMV Lease,V-1091,Manufacturing,2025-07-06,12,55,1601718,84,1396,81,38,Vehicle refresh,Working capital line increase,Relationship manager call within 14 days
+CU-7405,Lakeside Services,Equipment Loan,V-1089,Transportation,2025-11-03,8,53,305436,60,1109,64,33,Warehouse automation upgrade,Equipment refresh loan,Flag for proactive outreach
+CU-7276,Ridgeline Services,Equipment Loan,V-1010,Specialty Vehicles,2025-02-06,17,82,1265772,84,1688,74,51,Warehouse automation upgrade,Equipment refresh loan,Send renewal offer email
+CU-7455,Seacoast Services,FMV Lease,V-1065,Medical Equipment,2024-11-08,20,61,1820560,84,2096,57,34,Vehicle refresh,Working capital + trailer financing,Relationship manager call within 14 days
+CU-7142,Prairie Enterprises,FMV Lease,V-1049,Warehouse Automation,2024-03-13,28,75,1448242,84,1723,92,61,Trailer expansion,Repeat equipment lease renewal,Send renewal offer email
+CU-7366,Seacoast Partners,Equipment Loan,V-1065,Medical Equipment,2025-05-07,14,56,589974,84,1900,68,9,Second location equipment,Working capital + trailer financing,Schedule equipment lifecycle review
+CU-7068,Prairie Industries,FMV Lease,V-1030,Material Handling,2026-03-03,4,76,1867396,60,1424,43,12,Trailer expansion,Repeat equipment lease renewal,Schedule equipment lifecycle review
+CU-7211,Seacoast Services,Equipment Loan,V-1044,Municipal Equipment,2023-10-15,33,82,194585,48,281,37,33,Trailer expansion,Working capital + trailer financing,Send renewal offer email
+CU-7169,Ridgeline Logistics,Equipment Loan,V-1078,Manufacturing,2025-01-07,18,67,220174,72,1759,88,33,Fleet replacement cycle,Working capital + trailer financing,Relationship manager call within 14 days
+CU-7494,Cornerstone Services,Working Capital,V-1091,Manufacturing,2025-02-06,17,80,906361,60,1332,63,35,Warehouse automation upgrade,Equipment refresh loan,Relationship manager call within 14 days
+CU-7376,Timberline Services,Working Capital,V-1042,Material Handling,2025-09-04,10,79,1352513,72,1275,21,13,Vehicle refresh,Repeat equipment lease renewal,Relationship manager call within 14 days
+CU-7401,Prairie Services,$1 Buyout,V-1043,Transportation,2024-06-11,25,42,26920,60,1036,52,9,Vehicle refresh,Working capital + trailer financing,Flag for proactive outreach
+CU-7273,Coastal Logistics,FMV Lease,V-1016,Manufacturing,2022-08-21,47,84,401010,60,352,69,34,Vehicle refresh,Working capital line increase,Schedule equipment lifecycle review
+CU-7110,Coastal Services,FMV Lease,V-1080,Medical Equipment,2024-07-11,24,73,98253,48,484,38,22,Trailer expansion,Working capital line increase,Flag for proactive outreach
+CU-7249,Timberline Group,Equipment Loan,V-1011,Material Handling,2024-08-10,23,89,733719,48,460,66,30,Fleet replacement cycle,Working capital line increase,Relationship manager call within 14 days
+CU-7146,Highland Enterprises,Working Capital,V-1087,Manufacturing,2024-11-08,20,46,412062,84,1281,20,52,Vehicle refresh,Working capital + trailer financing,Flag for proactive outreach
+CU-7093,Riverside Enterprises,Working Capital,V-1023,Material Handling,2025-09-04,10,59,952723,36,595,71,6,Vehicle refresh,Repeat equipment lease renewal,Relationship manager call within 14 days
+CU-7153,Coastal Enterprises,Working Capital,V-1052,Manufacturing,2023-05-18,38,43,959469,72,811,79,43,Trailer expansion,Working capital + trailer financing,Send renewal offer email
+CU-7368,Prairie Industries,Equipment Loan,V-1007,Municipal Equipment,2024-12-08,19,96,1069753,48,864,42,36,Seasonal equipment add-on,Equipment refresh loan,Flag for proactive outreach
+CU-7468,Cornerstone Group,Equipment Loan,V-1029,Medical Equipment,2024-02-12,29,61,698018,48,476,66,58,Second location equipment,Working capital line increase,Schedule equipment lifecycle review
+CU-7084,Highland Industries,FMV Lease,V-1009,Specialty Vehicles,2023-05-18,38,71,300318,48,211,87,29,Second location equipment,Repeat equipment lease renewal,Send renewal offer email
+CU-7246,Coastal Enterprises,FMV Lease,V-1068,Warehouse Automation,2023-09-15,34,48,220268,36,61,73,34,Vehicle refresh,Equipment refresh loan,Flag for proactive outreach
+CU-7166,Coastal Partners,Working Capital,V-1071,Manufacturing,2026-02-01,5,76,987286,72,2132,65,6,Fleet replacement cycle,Working capital + trailer financing,Send renewal offer email
+CU-7164,Lakeside Services,Equipment Loan,V-1005,Transportation,2022-11-19,44,98,79699,48,128,55,14,Trailer expansion,Working capital line increase,Flag for proactive outreach
+CU-7200,Harborview Logistics,Equipment Loan,V-1065,Medical Equipment,2024-03-13,28,63,668249,84,1074,84,50,Fleet replacement cycle,Working capital + trailer financing,Schedule equipment lifecycle review
+CU-7229,Highland Services,Equipment Loan,V-1020,Medical Equipment,2025-12-03,7,78,1890287,48,1312,27,55,Fleet replacement cycle,Repeat equipment lease renewal,Schedule equipment lifecycle review
+CU-7075,Harborview Partners,Equipment Loan,V-1097,Transportation,2026-04-02,3,94,1495192,72,2115,45,46,Seasonal equipment add-on,Working capital line increase,Relationship manager call within 14 days
+CU-7479,Riverside Partners,Equipment Loan,V-1064,Manufacturing,2024-03-13,28,95,62618,48,411,86,25,Trailer expansion,Working capital + trailer financing,Schedule equipment lifecycle review
+CU-7359,Lakeside Enterprises,Equipment Loan,V-1049,Warehouse Automation,2025-04-07,15,67,1536726,60,1267,59,37,Warehouse automation upgrade,Working capital + trailer financing,Flag for proactive outreach
+CU-7251,Lakeside Partners,FMV Lease,V-1044,Municipal Equipment,2023-12-14,31,62,807812,72,767,65,46,Second location equipment,Repeat equipment lease renewal,Schedule equipment lifecycle review
+CU-7120,Timberline Partners,$1 Buyout,V-1036,Specialty Vehicles,2024-02-12,29,40,959336,72,808,82,16,Trailer expansion,Working capital line increase,Relationship manager call within 14 days
+CU-7311,Prairie Services,$1 Buyout,V-1034,Transportation,2023-03-19,40,41,49791,48,227,78,36,Seasonal equipment add-on,Working capital + trailer financing,Schedule equipment lifecycle review
+CU-7300,Riverside Logistics,FMV Lease,V-1026,Transportation,2025-03-08,16,75,215701,72,1552,25,21,Trailer expansion,Working capital line increase,Schedule equipment lifecycle review
+CU-7256,Seacoast Partners,Equipment Loan,V-1020,Medical Equipment,2023-06-17,37,81,112711,60,504,81,54,Vehicle refresh,Repeat equipment lease renewal,Relationship manager call within 14 days
+CU-7355,Riverside Logistics,FMV Lease,V-1005,Transportation,2023-09-15,34,52,104775,36,53,94,14,Trailer expansion,Working capital + trailer financing,Flag for proactive outreach
+CU-7400,Highland Enterprises,FMV Lease,V-1019,Transportation,2024-10-09,21,94,212277,60,989,55,37,Seasonal equipment add-on,Working capital + trailer financing,Relationship manager call within 14 days
+CU-7226,Prairie Group,$1 Buyout,V-1024,Specialty Vehicles,2026-04-02,3,72,1252940,48,1380,35,52,Second location equipment,Working capital line increase,Flag for proactive outreach
+CU-7354,Prairie Services,Working Capital,V-1009,Specialty Vehicles,2023-05-18,38,79,987277,84,1288,69,38,Seasonal equipment add-on,Equipment refresh loan,Schedule equipment lifecycle review
+CU-7235,Lakeside Logistics,Equipment Loan,V-1035,Material Handling,2024-06-11,25,78,600834,72,1340,45,26,Warehouse automation upgrade,Repeat equipment lease renewal,Send renewal offer email
+CU-7383,Seacoast Logistics,FMV Lease,V-1074,Municipal Equipment,2024-03-13,28,83,1209094,84,1345,59,68,Trailer expansion,Equipment refresh loan,Schedule equipment lifecycle review
+CU-7275,Prairie Services,Working Capital,V-1065,Medical Equipment,2025-07-06,12,48,217557,48,1069,53,49,Fleet replacement cycle,Equipment refresh loan,Schedule equipment lifecycle review
+CU-7037,Ridgeline Partners,FMV Lease,V-1023,Material Handling,2024-02-12,29,85,191628,48,471,61,21,Warehouse automation upgrade,Working capital line increase,Relationship manager call within 14 days
+CU-7197,Riverside Logistics,$1 Buyout,V-1029,Medical Equipment,2024-03-13,28,57,42865,36,228,73,21,Seasonal equipment add-on,Working capital line increase,Send renewal offer email
+CU-7140,Seacoast Industries,Equipment Loan,V-1008,Manufacturing,2025-01-07,18,54,1525061,48,963,80,47,Trailer expansion,Working capital line increase,Relationship manager call within 14 days
+CU-7365,Ridgeline Group,Equipment Loan,V-1027,Warehouse Automation,2025-08-05,11,91,1888107,72,1988,21,21,Second location equipment,Repeat equipment lease renewal,Relationship manager call within 14 days
+CU-7245,Riverside Logistics,Equipment Loan,V-1006,Specialty Vehicles,2025-07-06,12,72,1625574,48,983,36,47,Trailer expansion,Repeat equipment lease renewal,Relationship manager call within 14 days
+CU-7440,Riverside Enterprises,Working Capital,V-1058,Municipal Equipment,2024-12-08,19,84,1159774,48,760,44,51,Warehouse automation upgrade,Equipment refresh loan,Flag for proactive outreach
+CU-7287,Lakeside Enterprises,Working Capital,V-1015,Municipal Equipment,2023-12-14,31,54,38863,84,1549,68,37,Vehicle refresh,Working capital line increase,Send renewal offer email
+CU-7060,Highland Industries,Equipment Loan,V-1029,Medical Equipment,2022-10-20,45,44,176752,36,26,32,8,Seasonal equipment add-on,Repeat equipment lease renewal,Send renewal offer email
+CU-7112,Highland Industries,FMV Lease,V-1095,Warehouse Automation,2023-09-15,34,77,81204,48,385,35,41,Warehouse automation upgrade,Working capital line increase,Relationship manager call within 14 days
+CU-7090,Seacoast Services,Equipment Loan,V-1049,Warehouse Automation,2023-08-16,35,65,70619,36,26,38,57,Warehouse automation upgrade,Repeat equipment lease renewal,Flag for proactive outreach
+CU-7437,Highland Logistics,Working Capital,V-1043,Transportation,2024-12-08,19,48,929261,84,1467,88,45,Warehouse automation upgrade,Repeat equipment lease renewal,Relationship manager call within 14 days
+CU-7007,Ridgeline Logistics,$1 Buyout,V-1093,Material Handling,2024-03-13,28,88,174270,36,153,39,39,Second location equipment,Repeat equipment lease renewal,Send renewal offer email
+CU-7361,Cornerstone Logistics,Equipment Loan,V-1084,Manufacturing,2022-11-19,44,90,139661,60,373,37,50,Vehicle refresh,Repeat equipment lease renewal,Flag for proactive outreach
+CU-7347,Ridgeline Services,$1 Buyout,V-1051,Manufacturing,2024-09-09,22,56,1090563,60,1024,70,49,Warehouse automation upgrade,Working capital + trailer financing,Flag for proactive outreach
+CU-7339,Coastal Services,FMV Lease,V-1027,Warehouse Automation,2025-11-03,8,46,1142532,84,2085,30,4,Warehouse automation upgrade,Working capital + trailer financing,Schedule equipment lifecycle review
+CU-7159,Prairie Enterprises,$1 Buyout,V-1005,Transportation,2023-10-15,33,43,599168,72,784,66,46,Second location equipment,Working capital + trailer financing,Schedule equipment lifecycle review
+CU-7151,Cornerstone Partners,$1 Buyout,V-1059,Specialty Vehicles,2026-01-02,6,47,1284972,84,2143,69,30,Trailer expansion,Working capital + trailer financing,Schedule equipment lifecycle review
+CU-7178,Prairie Enterprises,Equipment Loan,V-1058,Municipal Equipment,2025-10-04,9,44,576791,36,534,73,7,Warehouse automation upgrade,Repeat equipment lease renewal,Flag for proactive outreach
+CU-7394,Coastal Partners,FMV Lease,V-1015,Municipal Equipment,2023-02-17,41,71,1121308,84,984,78,12,Trailer expansion,Working capital + trailer financing,Flag for proactive outreach
+CU-7185,Harborview Industries,$1 Buyout,V-1065,Medical Equipment,2023-12-14,31,50,92614,84,1339,45,51,Fleet replacement cycle,Working capital line increase,Flag for proactive outreach
+CU-7450,Lakeside Industries,$1 Buyout,V-1080,Medical Equipment,2023-09-15,34,50,116260,36,47,90,36,Vehicle refresh,Working capital + trailer financing,Send renewal offer email
+CU-7011,Prairie Logistics,Equipment Loan,V-1001,Specialty Vehicles,2022-10-20,45,53,95430,48,82,23,32,Seasonal equipment add-on,Working capital + trailer financing,Relationship manager call within 14 days
+CU-7381,Coastal Partners,Equipment Loan,V-1087,Manufacturing,2023-08-16,35,83,890838,60,512,91,52,Seasonal equipment add-on,Repeat equipment lease renewal,Relationship manager call within 14 days
+CU-7104,Riverside Partners,FMV Lease,V-1023,Material Handling,2024-12-08,19,86,1490737,48,809,92,18,Fleet replacement cycle,Working capital line increase,Send renewal offer email
+CU-7082,Lakeside Logistics,Working Capital,V-1073,Medical Equipment,2024-03-13,28,76,105202,36,241,42,51,Vehicle refresh,Repeat equipment lease renewal,Relationship manager call within 14 days
+CU-7039,Harborview Logistics,Working Capital,V-1017,Warehouse Automation,2023-02-17,41,69,689855,72,757,35,33,Vehicle refresh,Repeat equipment lease renewal,Send renewal offer email
+CU-7315,Coastal Enterprises,$1 Buyout,V-1052,Manufacturing,2023-10-15,33,88,168228,36,92,51,6,Second location equipment,Working capital line increase,Send renewal offer email
+CU-7168,Cornerstone Enterprises,Working Capital,V-1024,Specialty Vehicles,2023-06-17,37,44,794962,60,701,75,67,Second location equipment,Repeat equipment lease renewal,Flag for proactive outreach
+CU-7470,Ridgeline Logistics,Equipment Loan,V-1006,Specialty Vehicles,2025-04-07,15,94,1816770,84,2242,60,29,Warehouse automation upgrade,Working capital + trailer financing,Schedule equipment lifecycle review
+CU-7297,Harborview Industries,Equipment Loan,V-1053,Warehouse Automation,2024-10-09,21,41,140902,36,398,91,22,Vehicle refresh,Working capital + trailer financing,Send renewal offer email
+CU-7475,Harborview Partners,$1 Buyout,V-1004,Transportation,2023-02-17,41,48,1008897,84,835,53,15,Trailer expansion,Repeat equipment lease renewal,Schedule equipment lifecycle review
+CU-7199,Harborview Industries,Equipment Loan,V-1051,Manufacturing,2024-11-08,20,49,1757014,84,1559,36,7,Fleet replacement cycle,Repeat equipment lease renewal,Relationship manager call within 14 days
+CU-7298,Harborview Industries,$1 Buyout,V-1069,Manufacturing,2025-03-08,16,84,919742,48,637,89,55,Seasonal equipment add-on,Working capital line increase,Send renewal offer email
+CU-7417,Coastal Industries,Working Capital,V-1009,Specialty Vehicles,2023-02-17,41,68,370419,60,342,39,8,Trailer expansion,Working capital + trailer financing,Relationship manager call within 14 days
+CU-7147,Seacoast Group,FMV Lease,V-1079,Construction,2022-08-21,47,61,778843,72,630,65,56,Fleet replacement cycle,Equipment refresh loan,Schedule equipment lifecycle review
+CU-7393,Cornerstone Industries,$1 Buyout,V-1005,Transportation,2022-10-20,45,98,266529,72,638,33,8,Warehouse automation upgrade,Working capital + trailer financing,Send renewal offer email
+CU-7148,Riverside Industries,$1 Buyout,V-1008,Manufacturing,2024-01-13,30,70,246813,36,167,48,41,Seasonal equipment add-on,Working capital + trailer financing,Flag for proactive outreach
+CU-7448,Highland Services,FMV Lease,V-1032,Manufacturing,2023-11-14,32,47,225207,84,1589,91,62,Seasonal equipment add-on,Working capital + trailer financing,Flag for proactive outreach
+CU-7288,Ridgeline Enterprises,FMV Lease,V-1047,Municipal Equipment,2024-09-09,22,70,674056,72,1462,25,19,Trailer expansion,Working capital + trailer financing,Schedule equipment lifecycle review
+CU-7124,Harborview Services,Equipment Loan,V-1089,Transportation,2025-03-08,16,54,802441,84,1765,68,49,Vehicle refresh,Equipment refresh loan,Schedule equipment lifecycle review
+CU-7369,Cornerstone Industries,Working Capital,V-1038,Municipal Equipment,2023-08-16,35,85,1088750,72,968,28,10,Seasonal equipment add-on,Equipment refresh loan,Flag for proactive outreach
+CU-7097,Ridgeline Services,Equipment Loan,V-1064,Manufacturing,2025-08-05,11,53,1334343,72,1702,58,45,Warehouse automation upgrade,Equipment refresh loan,Send renewal offer email
+CU-7144,Ridgeline Group,Equipment Loan,V-1085,Specialty Vehicles,2022-12-19,43,47,19850,48,107,22,6,Warehouse automation upgrade,Repeat equipment lease renewal,Relationship manager call within 14 days
+CU-7240,Seacoast Logistics,$1 Buyout,V-1035,Material Handling,2025-04-07,15,42,1280918,84,1659,65,49,Fleet replacement cycle,Working capital + trailer financing,Relationship manager call within 14 days
+CU-7443,Harborview Services,$1 Buyout,V-1054,Manufacturing,2023-09-15,34,66,1453398,84,942,77,23,Warehouse automation upgrade,Working capital line increase,Relationship manager call within 14 days
+CU-7098,Lakeside Partners,Working Capital,V-1064,Manufacturing,2022-09-20,46,40,119764,48,36,49,62,Vehicle refresh,Repeat equipment lease renewal,Schedule equipment lifecycle review
+CU-7408,Highland Services,$1 Buyout,V-1056,Municipal Equipment,2024-08-10,23,42,737895,60,880,88,36,Warehouse automation upgrade,Equipment refresh loan,Flag for proactive outreach
+CU-7123,Coastal Services,FMV Lease,V-1081,Warehouse Automation,2025-06-06,13,90,1981045,72,1691,20,14,Trailer expansion,Repeat equipment lease renewal,Schedule equipment lifecycle review
+CU-7184,Ridgeline Industries,Working Capital,V-1063,Construction,2024-02-12,29,50,1391966,84,1165,67,17,Vehicle refresh,Equipment refresh loan,Send renewal offer email
+CU-7203,Seacoast Services,Equipment Loan,V-1068,Warehouse Automation,2024-11-08,20,81,843837,36,348,47,13,Warehouse automation upgrade,Working capital + trailer financing,Flag for proactive outreach
+CU-7247,Cornerstone Logistics,FMV Lease,V-1018,Transportation,2024-01-13,30,69,674364,72,1082,31,36,Vehicle refresh,Working capital line increase,Relationship manager call within 14 days
+CU-7306,Seacoast Enterprises,Working Capital,V-1001,Specialty Vehicles,2024-09-09,22,49,1510902,60,1132,89,5,Second location equipment,Working capital line increase,Send renewal offer email
+CU-7299,Cornerstone Services,Working Capital,V-1053,Warehouse Automation,2025-07-06,12,88,334254,48,841,84,14,Fleet replacement cycle,Working capital line increase,Relationship manager call within 14 days
+CU-7352,Timberline Partners,Equipment Loan,V-1074,Municipal Equipment,2023-11-14,32,91,407893,60,598,76,54,Trailer expansion,Repeat equipment lease renewal,Relationship manager call within 14 days
+CU-7387,Ridgeline Industries,Working Capital,V-1017,Warehouse Automation,2024-06-11,25,92,1237821,60,635,60,58,Seasonal equipment add-on,Equipment refresh loan,Schedule equipment lifecycle review
+CU-7396,Cornerstone Logistics,$1 Buyout,V-1045,Material Handling,2022-11-19,44,82,189767,36,21,57,43,Trailer expansion,Working capital line increase,Flag for proactive outreach
+CU-7285,Cornerstone Group,Working Capital,V-1034,Transportation,2025-02-06,17,46,345737,72,1698,67,62,Fleet replacement cycle,Equipment refresh loan,Send renewal offer email
+CU-7126,Harborview Industries,$1 Buyout,V-1003,Warehouse Automation,2024-03-13,28,92,82089,48,392,35,38,Seasonal equipment add-on,Working capital + trailer financing,Relationship manager call within 14 days
+CU-7303,Coastal Logistics,Working Capital,V-1100,Material Handling,2022-09-20,46,41,25937,36,27,79,37,Seasonal equipment add-on,Equipment refresh loan,Send renewal offer email
+CU-7224,Highland Services,$1 Buyout,V-1027,Warehouse Automation,2025-07-06,12,56,673551,48,805,40,54,Warehouse automation upgrade,Repeat equipment lease renewal,Flag for proactive outreach
+CU-7419,Prairie Group,Equipment Loan,V-1025,Transportation,2023-05-18,38,58,197163,48,265,22,57,Warehouse automation upgrade,Working capital + trailer financing,Schedule equipment lifecycle review
+CU-7220,Riverside Group,$1 Buyout,V-1094,Transportation,2026-04-02,3,68,2041361,60,1722,71,34,Fleet replacement cycle,Working capital + trailer financing,Relationship manager call within 14 days
+CU-7130,Prairie Logistics,$1 Buyout,V-1100,Material Handling,2025-01-07,18,66,275887,60,1045,30,68,Trailer expansion,Working capital + trailer financing,Send renewal offer email
+CU-7421,Lakeside Industries,FMV Lease,V-1096,Warehouse Automation,2024-01-13,30,82,623902,72,1091,27,68,Warehouse automation upgrade,Working capital line increase,Flag for proactive outreach
+CU-7290,Prairie Logistics,FMV Lease,V-1058,Municipal Equipment,2023-09-15,34,46,119536,36,61,29,21,Vehicle refresh,Equipment refresh loan,Schedule equipment lifecycle review
+CU-7445,Riverside Services,FMV Lease,V-1062,Material Handling,2024-01-13,30,88,1312929,72,1280,45,25,Second location equipment,Equipment refresh loan,Schedule equipment lifecycle review
+CU-7377,Lakeside Services,FMV Lease,V-1082,Medical Equipment,2025-10-04,9,66,337432,48,910,43,14,Second location equipment,Working capital + trailer financing,Schedule equipment lifecycle review
+CU-7292,Cornerstone Group,Working Capital,V-1045,Material Handling,2023-08-16,35,57,871478,60,463,31,29,Fleet replacement cycle,Working capital + trailer financing,Schedule equipment lifecycle review
+CU-7356,Riverside Logistics,Working Capital,V-1029,Medical Equipment,2023-08-16,35,42,459936,48,333,32,65,Warehouse automation upgrade,Working capital line increase,Flag for proactive outreach
+CU-7295,Coastal Industries,Equipment Loan,V-1027,Warehouse Automation,2025-05-07,14,56,445017,60,945,43,69,Trailer expansion,Working capital + trailer financing,Relationship manager call within 14 days
+CU-7397,Highland Partners,Working Capital,V-1057,Material Handling,2025-09-04,10,78,2129563,84,2308,63,53,Trailer expansion,Working capital line increase,Flag for proactive outreach
+CU-7341,Highland Group,FMV Lease,V-1049,Warehouse Automation,2022-10-20,45,70,57709,48,82,60,4,Second location equipment,Working capital line increase,Send renewal offer email
+CU-7113,Seacoast Partners,FMV Lease,V-1050,Manufacturing,2025-02-06,17,77,311702,72,1378,52,67,Trailer expansion,Working capital line increase,Relationship manager call within 14 days
+CU-7180,Harborview Partners,$1 Buyout,V-1008,Manufacturing,2023-09-15,34,50,1315848,84,1529,21,29,Second location equipment,Repeat equipment lease renewal,Flag for proactive outreach
+CU-7308,Seacoast Services,FMV Lease,V-1083,Manufacturing,2024-07-11,24,44,744307,84,1811,62,64,Vehicle refresh,Working capital + trailer financing,Relationship manager call within 14 days
+CU-7433,Ridgeline Partners,$1 Buyout,V-1005,Transportation,2025-12-03,7,58,642345,72,2054,80,14,Fleet replacement cycle,Working capital line increase,Schedule equipment lifecycle review
+CU-7488,Seacoast Enterprises,Equipment Loan,V-1075,Manufacturing,2023-08-16,35,70,47901,36,28,36,11,Warehouse automation upgrade,Working capital line increase,Flag for proactive outreach
+CU-7482,Highland Group,Equipment Loan,V-1093,Material Handling,2023-09-15,34,69,450039,84,1021,70,9,Warehouse automation upgrade,Working capital line increase,Relationship manager call within 14 days

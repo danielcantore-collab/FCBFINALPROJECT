@@ -1,0 +1,361 @@
+rank,customer_id,customer_name,industry,retention_opportunity_score,messaging_mode,recommended_offer,suggested_outreach_timing,relationship_manager_notes,draft_email
+1,CU-7186,Lakeside Partners,Transportation,94.5,Retention-focused (soft touch),Working capital + trailer financing,Immediate (within 2 weeks),"Elevated churn risk — lead with relationship, not a sales pitch. Equipment replacement window is imminent — high timing relevance.","Subject: Checking in on your Transportation equipment plans
+
+Hi Lakeside Partners team,
+
+It's been 47 months since we set up your Working Capital, and we wanted to check in. We know equipment needs change, and we're here to make sure your financing keeps working for you — whether that's adjusting terms or exploring what's next.
+
+Would you be open to a quick call with your relationship manager in the next couple of weeks?
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"
+2,CU-7183,Harborview Industries,Specialty Vehicles,93.8,Retention-focused (soft touch),Working capital + trailer financing,Near-term (within 30-45 days),"Elevated churn risk — lead with relationship, not a sales pitch.","Subject: Checking in on your Specialty Vehicles equipment plans
+
+Hi Harborview Industries team,
+
+It's been 43 months since we set up your Working Capital, and we wanted to check in. We know equipment needs change, and we're here to make sure your financing keeps working for you — whether that's adjusting terms or exploring what's next.
+
+Would you be open to a quick call with your relationship manager in the next couple of weeks?
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"
+3,CU-7250,Harborview Industries,Specialty Vehicles,85.1,Retention-focused (soft touch),Working capital line increase,Planned outreach (next quarter),"Elevated churn risk — lead with relationship, not a sales pitch.","Subject: Checking in on your Specialty Vehicles equipment plans
+
+Hi Harborview Industries team,
+
+It's been 27 months since we set up your $1 Buyout, and we wanted to check in. We know equipment needs change, and we're here to make sure your financing keeps working for you — whether that's adjusting terms or exploring what's next.
+
+Would you be open to a quick call with your relationship manager in the next couple of weeks?
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"
+4,CU-7282,Harborview Enterprises,Specialty Vehicles,84.2,Retention-focused (soft touch),Equipment refresh loan,Planned outreach (next quarter),"Elevated churn risk — lead with relationship, not a sales pitch.","Subject: Checking in on your Specialty Vehicles equipment plans
+
+Hi Harborview Enterprises team,
+
+It's been 46 months since we set up your $1 Buyout, and we wanted to check in. We know equipment needs change, and we're here to make sure your financing keeps working for you — whether that's adjusting terms or exploring what's next.
+
+Would you be open to a quick call with your relationship manager in the next couple of weeks?
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"
+5,CU-7381,Coastal Partners,Manufacturing,81.9,Retention-focused (soft touch),Repeat equipment lease renewal,Planned outreach (next quarter),"Elevated churn risk — lead with relationship, not a sales pitch.","Subject: Checking in on your Manufacturing equipment plans
+
+Hi Coastal Partners team,
+
+It's been 35 months since we set up your Equipment Loan, and we wanted to check in. We know equipment needs change, and we're here to make sure your financing keeps working for you — whether that's adjusting terms or exploring what's next.
+
+Would you be open to a quick call with your relationship manager in the next couple of weeks?
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"
+6,CU-7269,Coastal Industries,Municipal Equipment,81.1,Growth / cross-sell,Equipment refresh loan,Planned outreach (next quarter),Healthy account — good candidate for proactive cross-sell.,"Subject: A next step for Coastal Industries
+
+Hi Coastal Industries team,
+
+Based on your equipment usage, it looks like fleet replacement cycle may be coming up. We'd love to talk through options like equipment refresh loan to help you stay ahead of it.
+
+Let us know a good time to connect.
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"
+7,CU-7194,Lakeside Industries,Medical Equipment,81.1,Retention-focused (soft touch),Working capital line increase,Immediate (within 2 weeks),"Elevated churn risk — lead with relationship, not a sales pitch. Equipment replacement window is imminent — high timing relevance.","Subject: Checking in on your Medical Equipment equipment plans
+
+Hi Lakeside Industries team,
+
+It's been 37 months since we set up your FMV Lease, and we wanted to check in. We know equipment needs change, and we're here to make sure your financing keeps working for you — whether that's adjusting terms or exploring what's next.
+
+Would you be open to a quick call with your relationship manager in the next couple of weeks?
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"
+8,CU-7030,Cornerstone Enterprises,Medical Equipment,78.3,Retention-focused (soft touch),Working capital + trailer financing,Planned outreach (next quarter),"Elevated churn risk — lead with relationship, not a sales pitch.","Subject: Checking in on your Medical Equipment equipment plans
+
+Hi Cornerstone Enterprises team,
+
+It's been 30 months since we set up your Equipment Loan, and we wanted to check in. We know equipment needs change, and we're here to make sure your financing keeps working for you — whether that's adjusting terms or exploring what's next.
+
+Would you be open to a quick call with your relationship manager in the next couple of weeks?
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"
+9,CU-7256,Seacoast Partners,Medical Equipment,78.2,Retention-focused (soft touch),Repeat equipment lease renewal,Planned outreach (next quarter),"Elevated churn risk — lead with relationship, not a sales pitch.","Subject: Checking in on your Medical Equipment equipment plans
+
+Hi Seacoast Partners team,
+
+It's been 37 months since we set up your Equipment Loan, and we wanted to check in. We know equipment needs change, and we're here to make sure your financing keeps working for you — whether that's adjusting terms or exploring what's next.
+
+Would you be open to a quick call with your relationship manager in the next couple of weeks?
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"
+10,CU-7352,Timberline Partners,Municipal Equipment,77.5,Retention-focused (soft touch),Repeat equipment lease renewal,Planned outreach (next quarter),"Elevated churn risk — lead with relationship, not a sales pitch.","Subject: Checking in on your Municipal Equipment equipment plans
+
+Hi Timberline Partners team,
+
+It's been 32 months since we set up your Equipment Loan, and we wanted to check in. We know equipment needs change, and we're here to make sure your financing keeps working for you — whether that's adjusting terms or exploring what's next.
+
+Would you be open to a quick call with your relationship manager in the next couple of weeks?
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"
+11,CU-7479,Riverside Partners,Manufacturing,77.4,Growth / cross-sell,Working capital + trailer financing,Planned outreach (next quarter),Healthy account — good candidate for proactive cross-sell.,"Subject: A next step for Riverside Partners
+
+Hi Riverside Partners team,
+
+Based on your equipment usage, it looks like trailer expansion may be coming up. We'd love to talk through options like working capital + trailer financing to help you stay ahead of it.
+
+Let us know a good time to connect.
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"
+12,CU-7424,Coastal Enterprises,Construction,77.1,Retention-focused (soft touch),Working capital line increase,Immediate (within 2 weeks),"Elevated churn risk — lead with relationship, not a sales pitch. Equipment replacement window is imminent — high timing relevance.","Subject: Checking in on your Construction equipment plans
+
+Hi Coastal Enterprises team,
+
+It's been 38 months since we set up your $1 Buyout, and we wanted to check in. We know equipment needs change, and we're here to make sure your financing keeps working for you — whether that's adjusting terms or exploring what's next.
+
+Would you be open to a quick call with your relationship manager in the next couple of weeks?
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"
+13,CU-7406,Cornerstone Group,Transportation,76.9,Retention-focused (soft touch),Working capital line increase,Planned outreach (next quarter),"Elevated churn risk — lead with relationship, not a sales pitch.","Subject: Checking in on your Transportation equipment plans
+
+Hi Cornerstone Group team,
+
+It's been 37 months since we set up your Equipment Loan, and we wanted to check in. We know equipment needs change, and we're here to make sure your financing keeps working for you — whether that's adjusting terms or exploring what's next.
+
+Would you be open to a quick call with your relationship manager in the next couple of weeks?
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"
+14,CU-7298,Harborview Industries,Manufacturing,76.6,Retention-focused (soft touch),Working capital line increase,Planned outreach (next quarter),"Elevated churn risk — lead with relationship, not a sales pitch.","Subject: Checking in on your Manufacturing equipment plans
+
+Hi Harborview Industries team,
+
+It's been 16 months since we set up your $1 Buyout, and we wanted to check in. We know equipment needs change, and we're here to make sure your financing keeps working for you — whether that's adjusting terms or exploring what's next.
+
+Would you be open to a quick call with your relationship manager in the next couple of weeks?
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"
+15,CU-7427,Ridgeline Industries,Specialty Vehicles,76.1,Retention-focused (soft touch),Repeat equipment lease renewal,Immediate (within 2 weeks),"Elevated churn risk — lead with relationship, not a sales pitch. Equipment replacement window is imminent — high timing relevance.","Subject: Checking in on your Specialty Vehicles equipment plans
+
+Hi Ridgeline Industries team,
+
+It's been 47 months since we set up your Working Capital, and we wanted to check in. We know equipment needs change, and we're here to make sure your financing keeps working for you — whether that's adjusting terms or exploring what's next.
+
+Would you be open to a quick call with your relationship manager in the next couple of weeks?
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"
+16,CU-7395,Prairie Logistics,Material Handling,75.8,Retention-focused (soft touch),Working capital line increase,Planned outreach (next quarter),"Elevated churn risk — lead with relationship, not a sales pitch.","Subject: Checking in on your Material Handling equipment plans
+
+Hi Prairie Logistics team,
+
+It's been 47 months since we set up your Working Capital, and we wanted to check in. We know equipment needs change, and we're here to make sure your financing keeps working for you — whether that's adjusting terms or exploring what's next.
+
+Would you be open to a quick call with your relationship manager in the next couple of weeks?
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"
+17,CU-7077,Riverside Services,Manufacturing,75.6,Retention-focused (soft touch),Working capital line increase,Planned outreach (next quarter),"Elevated churn risk — lead with relationship, not a sales pitch. Payment behavior below average — confirm account standing before offering new credit.","Subject: Checking in on your Manufacturing equipment plans
+
+Hi Riverside Services team,
+
+It's been 39 months since we set up your Equipment Loan, and we wanted to check in. We know equipment needs change, and we're here to make sure your financing keeps working for you — whether that's adjusting terms or exploring what's next.
+
+Would you be open to a quick call with your relationship manager in the next couple of weeks?
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"
+18,CU-7119,Prairie Group,Material Handling,75.5,Growth / cross-sell,Repeat equipment lease renewal,Planned outreach (next quarter),Healthy account — good candidate for proactive cross-sell.,"Subject: A next step for Prairie Group
+
+Hi Prairie Group team,
+
+Based on your equipment usage, it looks like warehouse automation upgrade may be coming up. We'd love to talk through options like repeat equipment lease renewal to help you stay ahead of it.
+
+Let us know a good time to connect.
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"
+19,CU-7084,Highland Industries,Specialty Vehicles,74.8,Growth / cross-sell,Repeat equipment lease renewal,Planned outreach (next quarter),Healthy account — good candidate for proactive cross-sell.,"Subject: A next step for Highland Industries
+
+Hi Highland Industries team,
+
+Based on your equipment usage, it looks like second location equipment may be coming up. We'd love to talk through options like repeat equipment lease renewal to help you stay ahead of it.
+
+Let us know a good time to connect.
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"
+20,CU-7463,Timberline Group,Material Handling,73.9,Growth / cross-sell,Repeat equipment lease renewal,Planned outreach (next quarter),Healthy account — good candidate for proactive cross-sell.,"Subject: A next step for Timberline Group
+
+Hi Timberline Group team,
+
+Based on your equipment usage, it looks like fleet replacement cycle may be coming up. We'd love to talk through options like repeat equipment lease renewal to help you stay ahead of it.
+
+Let us know a good time to connect.
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"
+21,CU-7273,Coastal Logistics,Manufacturing,73.7,Growth / cross-sell,Working capital line increase,Planned outreach (next quarter),Healthy account — good candidate for proactive cross-sell.,"Subject: A next step for Coastal Logistics
+
+Hi Coastal Logistics team,
+
+Based on your equipment usage, it looks like vehicle refresh may be coming up. We'd love to talk through options like working capital line increase to help you stay ahead of it.
+
+Let us know a good time to connect.
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"
+22,CU-7456,Highland Industries,Medical Equipment,73.7,Retention-focused (soft touch),Working capital + trailer financing,Planned outreach (next quarter),"Elevated churn risk — lead with relationship, not a sales pitch.","Subject: Checking in on your Medical Equipment equipment plans
+
+Hi Highland Industries team,
+
+It's been 31 months since we set up your Equipment Loan, and we wanted to check in. We know equipment needs change, and we're here to make sure your financing keeps working for you — whether that's adjusting terms or exploring what's next.
+
+Would you be open to a quick call with your relationship manager in the next couple of weeks?
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"
+23,CU-7498,Cornerstone Logistics,Municipal Equipment,73.3,Growth / cross-sell,Working capital line increase,Immediate (within 2 weeks),Equipment replacement window is imminent — high timing relevance.,"Subject: A next step for Cornerstone Logistics
+
+Hi Cornerstone Logistics team,
+
+Based on your equipment usage, it looks like trailer expansion may be coming up. We'd love to talk through options like working capital line increase to help you stay ahead of it.
+
+Let us know a good time to connect.
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"
+24,CU-7182,Seacoast Services,Medical Equipment,73.3,Retention-focused (soft touch),Working capital line increase,Planned outreach (next quarter),"Elevated churn risk — lead with relationship, not a sales pitch.","Subject: Checking in on your Medical Equipment equipment plans
+
+Hi Seacoast Services team,
+
+It's been 20 months since we set up your Working Capital, and we wanted to check in. We know equipment needs change, and we're here to make sure your financing keeps working for you — whether that's adjusting terms or exploring what's next.
+
+Would you be open to a quick call with your relationship manager in the next couple of weeks?
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"
+25,CU-7087,Highland Logistics,Material Handling,73.0,Retention-focused (soft touch),Working capital line increase,Immediate (within 2 weeks),"Elevated churn risk — lead with relationship, not a sales pitch. Equipment replacement window is imminent — high timing relevance.","Subject: Checking in on your Material Handling equipment plans
+
+Hi Highland Logistics team,
+
+It's been 43 months since we set up your FMV Lease, and we wanted to check in. We know equipment needs change, and we're here to make sure your financing keeps working for you — whether that's adjusting terms or exploring what's next.
+
+Would you be open to a quick call with your relationship manager in the next couple of weeks?
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"
+26,CU-7396,Cornerstone Logistics,Material Handling,72.9,Growth / cross-sell,Working capital line increase,Immediate (within 2 weeks),Equipment replacement window is imminent — high timing relevance.,"Subject: A next step for Cornerstone Logistics
+
+Hi Cornerstone Logistics team,
+
+Based on your equipment usage, it looks like trailer expansion may be coming up. We'd love to talk through options like working capital line increase to help you stay ahead of it.
+
+Let us know a good time to connect.
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"
+27,CU-7016,Ridgeline Services,Specialty Vehicles,72.7,Growth / cross-sell,Working capital line increase,Immediate (within 2 weeks),Equipment replacement window is imminent — high timing relevance.,"Subject: A next step for Ridgeline Services
+
+Hi Ridgeline Services team,
+
+Based on your equipment usage, it looks like trailer expansion may be coming up. We'd love to talk through options like working capital line increase to help you stay ahead of it.
+
+Let us know a good time to connect.
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"
+28,CU-7132,Cornerstone Logistics,Construction,72.1,Retention-focused (soft touch),Working capital line increase,Planned outreach (next quarter),"Elevated churn risk — lead with relationship, not a sales pitch.","Subject: Checking in on your Construction equipment plans
+
+Hi Cornerstone Logistics team,
+
+It's been 45 months since we set up your FMV Lease, and we wanted to check in. We know equipment needs change, and we're here to make sure your financing keeps working for you — whether that's adjusting terms or exploring what's next.
+
+Would you be open to a quick call with your relationship manager in the next couple of weeks?
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"
+29,CU-7209,Ridgeline Partners,Warehouse Automation,71.9,Retention-focused (soft touch),Working capital line increase,Planned outreach (next quarter),"Elevated churn risk — lead with relationship, not a sales pitch.","Subject: Checking in on your Warehouse Automation equipment plans
+
+Hi Ridgeline Partners team,
+
+It's been 35 months since we set up your $1 Buyout, and we wanted to check in. We know equipment needs change, and we're here to make sure your financing keeps working for you — whether that's adjusting terms or exploring what's next.
+
+Would you be open to a quick call with your relationship manager in the next couple of weeks?
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"
+30,CU-7450,Lakeside Industries,Medical Equipment,71.1,Growth / cross-sell,Working capital + trailer financing,Immediate (within 2 weeks),Payment behavior below average — confirm account standing before offering new credit. Equipment replacement window is imminent — high timing relevance.,"Subject: A next step for Lakeside Industries
+
+Hi Lakeside Industries team,
+
+Based on your equipment usage, it looks like vehicle refresh may be coming up. We'd love to talk through options like working capital + trailer financing to help you stay ahead of it.
+
+Let us know a good time to connect.
+
+Best,
+Your Equipment Finance Team
+
+[Draft only — requires relationship manager review before sending.]"

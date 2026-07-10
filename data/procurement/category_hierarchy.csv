@@ -1,0 +1,37 @@
+category_id,parent_category_id,category_name,category_level,category_path
+CAT-001,,Direct Materials,1,Direct Materials
+CAT-002,CAT-001,Metals,2,Direct Materials > Metals
+CAT-003,CAT-001,Electronics,2,Direct Materials > Electronics
+CAT-004,CAT-001,Chemicals,2,Direct Materials > Chemicals
+CAT-005,CAT-001,Packaging,2,Direct Materials > Packaging
+CAT-006,CAT-001,Medical Components,2,Direct Materials > Medical Components
+CAT-007,,Logistics,1,Logistics
+CAT-008,CAT-007,Parcel,2,Logistics > Parcel
+CAT-009,CAT-007,Freight,2,Logistics > Freight
+CAT-010,CAT-007,Warehousing,2,Logistics > Warehousing
+CAT-011,CAT-007,Fleet,2,Logistics > Fleet
+CAT-012,CAT-007,Customs Brokerage,2,Logistics > Customs Brokerage
+CAT-013,,Technology,1,Technology
+CAT-014,CAT-013,Cloud,2,Technology > Cloud
+CAT-015,CAT-013,Software,2,Technology > Software
+CAT-016,CAT-013,Cybersecurity,2,Technology > Cybersecurity
+CAT-017,CAT-013,Data Platforms,2,Technology > Data Platforms
+CAT-018,CAT-013,Devices,2,Technology > Devices
+CAT-019,,Facilities,1,Facilities
+CAT-020,CAT-019,Maintenance,2,Facilities > Maintenance
+CAT-021,CAT-019,Utilities,2,Facilities > Utilities
+CAT-022,CAT-019,Security,2,Facilities > Security
+CAT-023,CAT-019,Construction,2,Facilities > Construction
+CAT-024,CAT-019,Janitorial,2,Facilities > Janitorial
+CAT-025,,Professional Services,1,Professional Services
+CAT-026,CAT-025,Consulting,2,Professional Services > Consulting
+CAT-027,CAT-025,Legal,2,Professional Services > Legal
+CAT-028,CAT-025,Finance,2,Professional Services > Finance
+CAT-029,CAT-025,Engineering,2,Professional Services > Engineering
+CAT-030,CAT-025,Temp Labor,2,Professional Services > Temp Labor
+CAT-031,,MRO,1,MRO
+CAT-032,CAT-031,Spare Parts,2,MRO > Spare Parts
+CAT-033,CAT-031,Tools,2,MRO > Tools
+CAT-034,CAT-031,Industrial Supplies,2,MRO > Industrial Supplies
+CAT-035,CAT-031,Safety,2,MRO > Safety
+CAT-036,CAT-031,Calibration,2,MRO > Calibration
